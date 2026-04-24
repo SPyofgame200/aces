@@ -1,0 +1,279 @@
+// Theme: ACES glass
+// Style: transparent glass
+// Block: smooth fluid
+[data-md-color-scheme="aces"] {
+    --md-default-fg-color: hsla(227, 27%, 95%, 1);
+    --md-default-fg-color--light: hsla(227, 27%, 90%, 0.75);
+    --md-default-fg-color--lighter: hsla(227, 27%, 90%, 0.5);
+    --md-default-fg-color--lightest: hsla(227, 27%, 90%, 0.25);
+    --md-default-bg-color: transparent;
+    --md-default-bg-color--light: transparent;
+    --md-default-bg-color--lighter: transparent;
+    --md-default-bg-color--lightest: transparent;
+    --md-primary-fg-color: transparent;
+    --md-accent-fg-color: hsl(28, 100%, 58%);
+    --md-typeset-a-color: hsla(227, 85%, 82%, 1);
+    --md-typeset-color: hsla(227, 27%, 92%, 1);
+    --md-code-fg-color: hsla(227, 27%, 90%, 1);
+    --md-code-bg-color: hsla(227, 27%, 11%, 0.2);
+    --md-footer-bg-color: hsla(227, 15%, 12%, 0.72);
+    --md-footer-bg-color--dark: hsla(227, 15%, 8%, 0.9);
+    --md-admonition-bg-color: hsla(227, 35%, 12%, 0.42);
+    --md-admonition-fg-color: var(--md-default-fg-color);
+
+    .md-main {
+        background:
+            radial-gradient(ellipse at 0% 100%, hsla(185, 35%, 45%, 0.35) 0%, hsla(185, 35%, 45%, 0) 28%),
+            linear-gradient(to bottom, hsla(198, 76%, 54%, 0.22), hsla(240, 28%, 20%, 0.5)),
+            linear-gradient(135deg, hsl(0, 58%, 25%), hsl(218, 80%, 19%));
+        background-size: 400% 400%;
+        animation: md-gradient 27s ease-in-out infinite;
+    }
+
+    .md-container,
+    .md-content,
+    .md-content__inner,
+    .md-sidebar,
+    .md-sidebar__scrollwrap {
+        background: transparent;
+    }
+
+    .md-header {
+        background: transparent;
+        box-shadow: none;
+    }
+
+    .md-header__inner {
+        background:
+            linear-gradient(
+                30deg,
+                hsla(250, 100%, 17%, 0.72),
+                hsla(272, 100%, 17%, 0.72),
+                hsla(222, 100%, 17%, 0.72),
+                hsla(292, 100%, 17%, 0.72)
+            );
+        background-size: 400% 400%;
+        animation: md-gradient 72s ease-out infinite;
+        backdrop-filter: blur(3px);
+        transition: background 0.3s ease, backdrop-filter 0.3s ease;
+    }
+
+    .md-tabs {
+        background:
+            linear-gradient(
+                30deg,
+                hsla(250, 100%, 17%, 0.72),
+                hsla(272, 100%, 17%, 0.72),
+                hsla(222, 100%, 17%, 0.72),
+                hsla(292, 100%, 17%, 0.72)
+            );
+        background-size: 400% 400%;
+        animation: md-gradient 72s ease-in-out infinite;
+    }
+
+    .md-container .md-grid .md-tabs__list,
+    .md-header__inner .md-header__button:not(.md-logo),
+    .md-search__form,
+    .md-nav__title,
+    .md-nav__link--active,
+    .md-typeset table:not([class]) {
+        background: hsla(0, 0%, 100%, 0.1);
+        border-top: 1px solid hsla(0, 0%, 100%, 0.18);
+        border-left: 1px solid hsla(0, 0%, 100%, 0.18);
+        border-radius: 8px;
+        backdrop-filter: blur(7px);
+        box-shadow: 0 0.45rem 1.25rem hsla(227, 72%, 5%, 0.2);
+    }
+
+    .md-search__form:hover,
+    .md-search__form:focus-within {
+        background: hsla(0, 0%, 100%, 0.16);
+    }
+
+    .md-search__inner {
+        padding: 0;
+    }
+
+    .md-header__source {
+        margin-right: 1em;
+    }
+
+    .md-subhead {
+        position: absolute;
+        top: 1em;
+        left: 1em;
+        height: 2em;
+        z-index: -1;
+        border-radius: 50%;
+        background: linear-gradient(-45deg, rgb(227, 227, 90), rgba(100, 227, 127, 0));
+        filter: drop-shadow(0 0 0.6em rgb(227, 227, 127));
+        animation:
+            tailStar 27s ease-in-out infinite,
+            headStar 27s ease-in-out infinite;
+    }
+
+    .md-tabs__link {
+        margin-top: 0.3em;
+    }
+
+    .md-container .md-grid .md-tabs__list {
+        margin-left: 1.45em;
+        margin-top: 0.8em;
+        margin-bottom: 1em;
+        min-height: 3.3em;
+        position: relative;
+        z-index: 3;
+    }
+
+    :hover > .md-code__nav {
+        background-color: transparent;
+    }
+
+    img[src$="#only-light"],
+    img[src$="#gh-light-mode-only"] {
+        display: initial;
+    }
+
+    img[src$="#only-dark"],
+    img[src$="#gh-dark-mode-only"] {
+        display: none;
+    }
+}
+
+@each $name, $color in (
+    "pink": hsl(340, 81%, 63%),
+    "purple": hsl(291, 43%, 63%),
+    "deep-purple": hsl(262, 63%, 70%),
+    "indigo": hsl(219, 56%, 63%),
+    "teal": hsl(174, 100%, 40%),
+    "green": hsl(122, 39%, 60%),
+    "deep-orange": hsl(14, 100%, 73%),
+    "brown": hsl(16, 45%, 60%),
+    "grey": hsl(219, 56%, 63%),
+    "blue-grey": hsl(219, 56%, 63%),
+    "white": hsl(219, 56%, 63%),
+    "black": hsl(219, 56%, 63%)
+) {
+    [data-md-color-scheme="aces"][data-md-color-primary="#{$name}"] {
+        --md-typeset-a-color: #{$color};
+    }
+}
+
+@keyframes md-gradient {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    25% {
+        background-position: 25% 75%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    75% {
+        background-position: 25% 75%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+@keyframes tailStar {
+    0% {
+        width: 5vw;
+    }
+
+    4% {
+        width: 9vw;
+    }
+
+    10% {
+        width: 12vw;
+    }
+
+    15% {
+        width: 14vw;
+    }
+
+    25% {
+        width: 15vw;
+    }
+
+    27% {
+        width: 22vw;
+    }
+
+    70% {
+        width: 15vw;
+    }
+
+    80% {
+        width: 8vw;
+    }
+
+    90% {
+        width: 2vw;
+    }
+
+    100% {
+        width: 0;
+    }
+}
+
+@keyframes headStar {
+    0% {
+        transform: translateX(-10vw);
+    }
+
+    4% {
+        transform: translateX(10vw);
+    }
+
+    10% {
+        transform: translateX(60vw);
+    }
+
+    15% {
+        transform: translateX(69vw);
+    }
+
+    25% {
+        transform: translateX(100vw);
+    }
+
+    27% {
+        transform: translateX(200vw);
+    }
+
+    70% {
+        transform: translateX(100vw);
+    }
+
+    80% {
+        transform: translateX(5vw);
+    }
+
+    90% {
+        transform: translateX(0);
+    }
+
+    100% {
+        transform: translateX(-10vw);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    [data-md-color-scheme="aces"] .md-main,
+    [data-md-color-scheme="aces"] .md-header__inner,
+    [data-md-color-scheme="aces"] .md-tabs,
+    [data-md-color-scheme="aces"] .md-subhead {
+        animation: none;
+    }
+
+    [data-md-color-scheme="aces"] .md-subhead {
+        display: none;
+    }
+}

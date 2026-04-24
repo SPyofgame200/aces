@@ -1,0 +1,55 @@
+:root {
+    --md-admonition-icon--markmapify-left: url('data:image/svg+xml,%3Csvg xmlns="http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg" width="20" height="20" viewBox="0 0 20 20"%3E%3Cg transform="translate(20 0) scale(-1 1)"%3E%3Cpath fill="currentColor" d="M18 6c0-1.104-.896-2.019-2-2H4a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h5.207a5.479 5.479 0 0 1-.185-1H4.001a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h8.004v4.597a5.46 5.46 0 0 1 1-.392V5H16a1 1 0 0 1 1 1v3.6a5.5 5.5 0 0 1 1.001.657V6Zm-3.5 13a4.5 4.5 0 1 0 0-9a4.5 4.5 0 0 0 0 9Zm0-7a.5.5 0 0 1 .5.5V14h1.5a.5.5 0 0 1 0 1H15v1.5a.5.5 0 0 1-1 0V15h-1.5a.5.5 0 0 1 0-1H14v-1.5a.5.5 0 0 1 .5-.5Z"%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E');
+    --md-admonition-icon--markmapify-right: url('data:image/svg+xml,%3Csvg xmlns="http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg" width="20" height="20" viewBox="0 0 20 20"%3E%3Cpath fill="currentColor" d="M18 6c0-1.104-.896-2.019-2-2H4a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h5.207a5.479 5.479 0 0 1-.185-1H4.001a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h8.004v4.597a5.46 5.46 0 0 1 1-.392V5H16a1 1 0 0 1 1 1v3.6a5.5 5.5 0 0 1 1.001.657V6Zm-3.5 13a4.5 4.5 0 1 0 0-9a4.5 4.5 0 0 0 0 9Zm0-7a.5.5 0 0 1 .5.5V14h1.5a.5.5 0 0 1 0 1H15v1.5a.5.5 0 0 1-1 0V15h-1.5a.5.5 0 0 1 0-1H14v-1.5a.5.5 0 0 1 .5-.5Z"%2F%3E%3C%2Fsvg%3E');
+    --md-admonition-icon--markmapify-open-left: url('data:image/svg+xml,%3Csvg xmlns="http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg" width="20" height="20" viewBox="0 0 20 20"%3E%3Cg transform="translate(20 0) scale(-1 1)"%3E%3Cpath fill="currentColor" d="m9.179 10.5l-.998.874a.5.5 0 1 0 .658.752l2-1.75a.5.5 0 0 0 0-.752l-2-1.75a.5.5 0 1 0-.658.752l.998.874H5.5a.5.5 0 0 0 0 1h3.679ZM16 16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h12ZM12 5v10H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h8Z"%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E');
+    --md-admonition-icon--markmapify-open-right: url('data:image/svg+xml,%3Csvg xmlns="http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg" width="20" height="20" viewBox="0 0 20 20"%3E%3Cpath fill="currentColor" d="m9.179 10.5l-.998.874a.5.5 0 1 0 .658.752l2-1.75a.5.5 0 0 0 0-.752l-2-1.75a.5.5 0 1 0-.658.752l.998.874H5.5a.5.5 0 0 0 0 1h3.679ZM16 16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h12ZM12 5v10H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h8Z"%2F%3E%3C%2Fsvg%3E');
+    --md-admonition-icon--markmapify: url('data:image/svg+xml,%3Csvg xmlns="http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg" width="24" height="24" viewBox="0 0 24 24"%3E%3Cpath fill="currentColor" d="M11 23q-.425 0-.713-.288T10 22v-1H5q-.825 0-1.413-.588T3 19V5q0-.825.588-1.413T5 3h5V2q0-.425.288-.713T11 1q.425 0 .713.288T12 2v20q0 .425-.288.713T11 23Zm-6-5h5v-6l-5 6Zm9 3v-9l5 6V5h-5V3h5q.825 0 1.413.588T21 5v14q0 .825-.588 1.413T19 21h-5Z"%2F%3E%3C%2Fsvg%3E');
+}
+
+.markmapify {
+    height: auto;
+    overflow: hidden;
+}
+
+.markmapify summary {
+    text-align: center;
+    justify-content: center;
+}
+
+.md-typeset .admonition.markmapify,
+.md-typeset details.markmapify {
+    border-color: rgb(141, 43, 1);
+    background-color: rgba(0, 43, 141, 0.027);
+}
+
+.md-typeset .markmapify>.admonition-title,
+.md-typeset .markmapify>summary {
+    background-color: rgba(141, 43, 0, 0.127);
+}
+
+.md-typeset .markmapify>.admonition-title::before,
+.md-typeset .markmapify>summary::before {
+    background-color: rgb(141, 43, 0);
+    -webkit-mask-image: var(--md-admonition-icon--markmapify-left);
+    mask-image: var(--md-admonition-icon--markmapify-left);
+}
+
+.md-typeset .markmapify>.admonition-title::after,
+.md-typeset .markmapify>summary::after {
+    background-color: rgb(141, 43, 0);
+    -webkit-mask-image: var(--md-admonition-icon--markmapify-right);
+    mask-image: var(--md-admonition-icon--markmapify-right);
+}
+
+.md-typeset .markmapify[open]>summary:before {
+    background-color: rgb(141, 43, 0);
+    -webkit-mask-image: var(--md-admonition-icon--markmapify-open-left);
+    mask-image: var(--md-admonition-icon--markmapify-open-left);
+}
+
+.md-typeset .markmapify[open]>summary:after {
+    background-color: rgb(141, 43, 0);
+    transform: rotate(0deg);
+    -webkit-mask-image: var(--md-admonition-icon--markmapify-open-right);
+    mask-image: var(--md-admonition-icon--markmapify-open-right);
+}

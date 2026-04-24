@@ -1,0 +1,270 @@
+## Note: in order to use other plugins, this file must be used first
+## Focus: This file should only include the plugins that
+##            customize the pages
+##            blogs related features
+##            make up the content
+## End of note 
+## </>
+# ----------------------------------------------------------------
+# https://github.com/shyamd/mkdocs-bibtex
+# -> conda install -c conda-forge pypandoc
+# -> pip install mkdocs-bibtex
+#
+  # - bibtex:
+  #     bib_file: "docs/wiki/refs.bib"
+# ----------------------------------------------------------------
+# https://squidfunk.github.io/mkdocs-material/setup/setting-up-a-blog
+# -> mkdocs-material
+# 
+# Material for MkDocs makes it very easy to build a blog, 
+#     either as a sidecar to your documentation or standalone. 
+# Focus on your content while the engine does all the heavy lifting, 
+#     automatically generating archive 
+#     and category indexes, post slugs, configurable pagination 
+#     and more.
+  - blog:
+      blog_dir: blogs
+      blog_toc: true
+      post_url_date_format: yyyy/MM/dd
+      post_url_format: "publish/{date}/{slug}"
+      post_slugify: !!python/object/apply:pymdownx.slugs.slugify
+        kwds:
+          case: lower
+      post_slugify_separator: "-"
+      post_excerpt: optional
+      post_excerpt_max_authors: 4
+      post_excerpt_max_categories: 7
+      post_readtime: false
+      post_readtime_words_per_minute: 272
+      archive: true
+      archive_name: Archives
+      archive_url_date_format: yyyy/MM/dd
+      archive_url_format: "archive/{date}"
+      archive_toc: true
+      categories: false
+      categories_name: Categories
+      categories_url_format: "category/{date}/{slug}"
+      categories_slugify: !!python/object/apply:pymdownx.slugs.slugify 
+        kwds:
+          case: lower
+      categories_slugify_separator: "-"
+      categories_allowed:
+        - General
+        - Search
+        - Performance
+      categories_toc: true
+      pagination: true
+      pagination_per_page: 10
+      pagination_url_format: "page/{page}"
+      pagination_format: "$link_first $link_previous ~2~ $link_next $link_last"
+      pagination_keep_content: true
+      authors: true
+      authors_file: blogs/.authors.yml
+      draft: true
+      draft_on_serve: true
+      draft_if_future_date: true
+# ----------------------------------------------------------------
+# https://github.com/unverbuggt/mkdocs-encryptcontent-plugin
+# -> pip install mkdocs-encryptcontent-plugin
+#
+# Note: Unneeded
+# This plugin allows you to have password protected articles and pages in MKdocs.
+# The content is encrypted with AES-256 in Python using PyCryptodome 
+#     and decrypted in the browser with Crypto-JS or Webcrypto.
+# It has been tested in Python Python 3.8+
+# Usecase
+#   I want to be able to protect the content of the page with a password.
+#   Define a password to protect each page independently or a global password to protect them all.
+#   If a global password exists, all articles and pages are protected with this password.
+#   If a password is defined in an article or a page, it is always used even if there is a global password.
+#   If a password is defined as an empty character string, content encryption is disabled.
+#   Additionally password levels can be defined in mkdocs.yml 
+#       or external yaml file with user/password credentials.
+  # - encryptcontent: {}
+  #     global_password: '<set-through-env>'
+  #     use_secret: 'ENCRYPTCONTENT_PASSWORD'
+  #     remember_password: True
+  #     default_expire_delay: 24   # <-- Default expire delay in hours (optional)
+  #     session_storage: False
+  #     title_prefix: '[Protected]'
+  #     summary: 'This content is protected with ACES encryption.'
+  #     placeholder: 'Provide password and press ENTER'
+  #     decryption_failure_message: 'Invalid password.'
+  #     encryption_info_message: 'Contact your administrator for access to this page.'
+  #     input_class: 'md-search__form md-search__input'
+  #     button_class: 'md-search__icon'
+  #     selfhost_download: false
+  #     selfhost: true
+  #     password_button: True
+  #     password_button_text: 'custom_text_button'
+  #     search_index: 'dynamically'
+  #     encrypted_something:
+  #       # <uniq name>: [<html tag>, <'class' or 'id'>]
+  #       mkdocs-encrypted-toc: [nav, class]
+  #       mkdocs-encrypted-footer: [div, id]
+  #       mkdocs-encrypted-footer-meta: [div, id]
+  #       md-footer__inner: [nav, class]
+  #       md-nav: [nav, class]
+  #     inject:
+  #       # <uniq name>: [<html tag>, <'class' or 'id'>]
+  #       md-content: [div, class]
+  #     # html_template_path: "/root/real/path/mkdocs_poc/my_html_template.html"
+  #     # js_template_path: "/root/real/path/mkdocs_poc/my_js_template.js"
+  #     # html_extra_vars:
+  #     #     my_extra: "extra value"
+  #     #     <key>: <value>
+  #     # js_extra_vars:
+  #     #     my_extra: "extra value"
+  #     #     <key>: <value>
+  #     # reload_scripts:
+  #     #     - 'js/example.js'
+  #     #     - '#autoexec'
+  #     translations:
+  #       en:
+  #       - title_prefix: '[Protected]'
+  #       - summary: 'This content is protected with ACES encryption.'
+  #       - placeholder: 'Provide password and press ENTER'
+  #       - password_button_text: 'Click to open !'
+  #       - decryption_failure_message: 'Invalid password.'
+  #       - encryption_info_message: 'Contact your administrator for access to this page.'
+# ----------------------------------------------------------------
+# https://github.com/timvink/mkdocs-enumerate-headings-plugin
+# -> pip3 install mkdocs-enumerate-headings-plugin
+#
+# MkDocs Plugin to enumerate the headings (h1-h6) across MkDocs pages.
+#  If you're looking to add heading numbers to your site to support exporting 
+#     to single-page standalone HTML or a PDF file, have a look at mkdocs-print-site-plugin instead!
+  # - enumerate-headings:
+  #     toc_depth: 3
+  #     strict: false
+  #     increment_across_pages: false
+  #     exclude:
+  #       - index.md
+  #       # - another_page.md
+  #     restart_increment_after:
+  #       - index.md
+  #     #   - second_section.md
+# ----------------------------------------------------------------
+# https://github.com/chrieke/mkdocs-exclude-search
+# -> pip install mkdocs-exclude-search
+#
+# A mkdocs plugin that excludes selected chapters from the docs search index.
+# If you only need to exclude a few pages or sections, mkdocs-material now introduced built-in search exclusion! 
+# The mkdocs-exclude-search plugin complements this with more configuration options 
+#     (wildcard exclusions, ignoring excluded subsections). 
+# It also provides search-exclusion functionality to regular mkdocs users.
+# Note: Might wanna use when there are enough content
+  - exclude-search:
+      exclude:
+        - wiki/testing/*
+        # - page.md
+        # - page.md#section
+        # - directory/*
+        # - /*/page.md
+        
+# ----------------------------------------------------------------
+# https://github.com/guts/mkdocs-rss-plugin/
+# -> pip install mkdocs-rss-plugin
+#
+# A plugin for MkDocs, the static site generator, which creates RSS 2.0 and JSON Feed 1.1 feeds
+#       using the creation and modification dates from git log and page metadata (YAML frontmatter).
+  # - rss:
+  #     match_path: blog/posts/.* 
+  #     abstract_chars_count: 160  # -1 for full content
+  #     abstract_delimiter: <!-- more -->
+  #     categories:
+  #       - categories
+  #       - tags 
+  #     comments_path: "#__comments"
+  #     date_from_meta:
+  #       as_creation: "date"
+  #       as_update: false
+  #       datetime_format: "%Y-%m-%d %H:%M"
+  #       default_timezone: Europe/Paris
+  #       default_time: "09:30"
+  #     enabled: true
+  #     feed_ttl: 1440
+  #     image: https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Feed-icon.svg/128px-Feed-icon.svg.png
+  #     length: 20
+  #     pretty_print: false
+  #     url_parameters:
+  #       utm_source: "documentation"
+  #       utm_medium: "RSS"
+  #       utm_campaign: "feed-syndication"
+  
+# ----------------------------------------------------------------
+# https://squidfunk.github.io/mkdocs-material/setup/setting-up-tags/
+# -> mkdocs-material
+#
+# Note: Enabled for wiki discovery and controlled concept metadata.
+#  - tags:
+#      enabled: !ENV [CI, false]
+#      tags_file: tags.md
+      # tags_extra_files:
+      #   compatibility.md:
+      #     - compat 
+      #   web.md:
+      #   - html
+      #   - js
+      #   - css
+      # tags_slugify: !!python/object/apply:pymdownx.slugs.slugify
+      #   kwds:
+      #     case: lower
+      # tags_slugify_separator: _
+      # tags_compare: !!python/name:material.plugins.tags.plugin.casefold
+      # tags_compare_reverse: true
+      #  tags_allowed:
+      #    - HTML5
+      #    - JavaScript
+      #    - CSS
+      # tags_slugify_format: "tag:{slug}"
+      # tags_hierarchy: true
+      # tags_hierarchy_separator: .
+      # tags_name_property: tags
+      # tags_name_variable: tags
+      # listings_map:
+      #   custom-id:
+      #     scope: true
+      #     exclude: Internal
+      # shadow_tags:
+      #   - Draft
+      #   - Internal
+      # Need to update to newer version
+      # listings_sort_by: !!python/name:material.plugins.tags.item_title
+      # listings_sort_reverse: true
+      # tags_sort_by: !!python/name:material.plugins.tags.tag_name_casefold
+      # tags_sort_reverse: true
+      # listings_directive: $tags
+      # listings_toc: true
+      # shadow: true
+      # shadow_on_serve: false
+      # shadow_tags_prefix: _
+      # shadow_tags_suffix: Internal
+      # export: true
+      # export_file: tags.json
+      # export_only: true
+  - tags:
+      tags_hierarchy: true
+      tags_hierarchy_separator: .
+      tags_allowed:
+        - DP
+        - Bitmask
+        - Tutorial
+        - Template
+        - UI.Lab
+        - Learning.Path
+        - Source.Memory
+        - Archive.Health
+        - Problem.Pattern
+        - Proof.Ladder
+        - Command.Cockpit
+      listings_toc: true
+# ----------------------------------------------------------------
+# https://squidfunk.github.io/mkdocs-material/plugins/typeset/
+# -> mkdocs-material
+#
+# The typeset plugin allows to preserve the enriched presentation of titles and headlines 
+#     within the navigation and table of contents. 
+# This means that code blocks, icons, emojis and any other inline formatting 
+#     can be rendered exactly as defined in the page's content.
+  - typeset

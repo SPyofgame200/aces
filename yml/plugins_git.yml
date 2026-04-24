@@ -1,0 +1,37 @@
+## Note: it requires required_plugins to work, and have 2 spaces indent
+## Focus: This file only includes the plugins that 
+##             related to source control
+##             extract blame, author, and contributers
+## End of note
+## </>
+# ----------------------------------------------------------------    
+# https://github.com/timvink/mkdocs-git-revision-date-localized-plugin
+# -> pip3 install mkdocs-git-revision-date-localized-plugin
+#
+# MkDocs plugin that enables displaying the date of the last git modification of a page. 
+# The plugin uses babel and timeago.js to provide different localized date formats. 
+  - git-revision-date-localized:
+      enable_creation_date: true
+      enabled: !ENV [CI, false]
+      type: date
+      fallback_to_build_date: true
+# ----------------------------------------------------------------    
+# https://github.com/ojacques/mkdocs-git-committers-plugin-2
+# -> pip install mkdocs-git-committers-plugin-2
+#
+# MkDocs plugin for displaying a list of committers associated with a file in mkdocs. 
+# The plugin uses GitHub or GitLab API to fetch the list of contributors for each page.
+# Note: Currently not public the source yet
+  # - git-committers: 
+  #     repository: aces
+  #     branch: main
+  #     enabled: !ENV [CI, false]
+# ----------------------------------------------------------------
+# https://github.com/timvink/mkdocs-git-authors-plugin
+# -> pip install mkdocs-git-authors-plugin
+#
+# Lightweight MkDocs plugin to display git authors of a markdown page:
+# The plugin only considers authors of the current lines in the page 
+#   ('surviving code' using git blame).
+# Note: Currently not public the source yet
+  # - git-authors

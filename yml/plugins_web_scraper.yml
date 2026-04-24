@@ -1,0 +1,122 @@
+﻿## Note: it requires required_plugins to work, and have 2 spaces indent
+## Focus: This file only includes the plugins that
+##            extract a part of the web data
+##            convert them into downloadable file, like:
+##                .csv, .xlsx,
+##                .zip, .rar,
+##                .pdf, .docx
+## End of note
+## </>
+# ----------------------------------------------------------------
+# https://github.com/martinohanlon/mkdocs_autozip
+# -> pip3 install mkdocs-autozip
+#
+# As part of my work on online courses for the Raspberry Pi foundation, 
+#     I wanted to give people access to download a complete zip
+#         of the source content which made up our online courses.
+# 
+# We were already using mkdocs 
+#     to provide a, free to access, mirror of all our course content,
+#     so I decided to create a plugin to automatically zip
+#     all the source files used in creating the site.
+# 
+# Many of the images used in the content are hosted externally, 
+#     so the plugin also needed the ability to download external images 
+#     and include them in the zip.
+  - autozip:
+      source_zip_dir: home/download
+      source_zip_file_name: ACES.zip
+      add_source_zip_to_nav: False
+      source_zip_nav_description: Download ACES's site as zip
+      download_images: true
+      download_image_zip_dir: ACES-images
+      verbose: true
+# ----------------------------------------------------------------
+# https://github.com/zhaoterryy/mkdocs-pdf-export-plugin
+# -> pip install mkdocs-pdf-export-plugin
+#
+# The pdf-export plugin will export all markdown pages in your MkDocs repository 
+#     as PDF files using WeasyPrint. 
+# The exported documents support many advanced features missing in most other PDF exports, 
+#     such as a PDF Index and support for CSS paged media module.
+#
+# Note: Unneeded
+  # - pdf-export:
+  #     verbose: true
+  #     media_type: print
+  #     enabled_if_env: ENABLE_PDF_EXPORT
+  #     theme_handler_path: theme-handler.py
+  
+# ----------------------------------------------------------------
+# https://timvink.github.io/mkdocs-print-site-plugin/print_page.html
+# -> pip3 install mkdocs-print-site-plugin
+# 
+# Note: Overkill and unsuitable, might be considered later for books
+  # - print-site:
+  #     enabled: !ENV [ENABLED_PRINT_SITE, True]
+  #     add_to_navigation: false
+  #     print_page_title: 'All-encompassing Competitive Editorial Slayer'
+  #     add_print_site_banner: false
+  #     # Table of contents
+  #     add_table_of_contents: true
+  #     toc_title: 'Table of Contents'
+  #     toc_depth: 6
+  #     # Content-related
+  #     add_full_urls: false
+  #     enumerate_headings: true
+  #     enumerate_figures: true
+  #     add_cover_page: true
+  #     cover_page_template: ""
+  #     path_to_pdf: ""
+  #     include_css: true
+  #     exclude:
+# ----------------------------------------------------------------
+# https://github.com/orzih/mkdocs-with-pdf
+# -> pip install mkdocs-with-pdf 
+#
+# This plugin will generate a single PDF file from your MkDocs repository. 
+# This plugin is inspired by MkDocs PDF Export Plugin.
+# Cover and Table of Contents integrated in the PDF
+# Automatically numbers on heading(h1-h3).
+# Shift down sub-page headings level.
+# using WeasyPrint.
+# Note: Unusable, github no longer maintained
+  # - with-pdf: 
+  #     author: ACES
+  #     copyright: |-
+  #       Text is available under the <a href="https://creativecommons.org/licenses/by-sa/4.0/" title="https://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution Share Alike 4.0 International</a> License 🧾 <br>
+  #       Copyright &copy; 2020 - 2023 by Vo Hoang Anh <a href="https://www.facebook.com/SPectiar2k/" title="@SPyofgame#2702">[SPyofgame]</a> - <a href="https://discord.gg/mnfrH2Yr7c" title="All-encompassing Competitive Editorial Slayer"> ACES Organization</a> <br>
+  #       🍪 Change cookie settings
+  #     cover: false
+  #     back_cover: true
+  #     cover_title: TITLE TEXT
+  #     cover_subtitle: SUBTITLE TEXT
+  #     custom_template_path: TEMPLATES PATH
+      
+  #     toc_title: TOC TITLE TEXT
+  #     heading_shift: false
+  #     toc_level: 3
+  #     ordered_chapter_level: 2
+  #     excludes_children:
+  #         - 'release-notes/:upgrading'
+  #         - 'release-notes/:changelog'
+      
+  #     exclude_pages:
+  #         - 'bugs/'
+  #         - 'appendix/contribute/'
+  #     convert_iframe:
+  #         - src: IFRAME SRC
+  #           img: POSTER IMAGE URL
+  #           text: ALTERNATE TEXT
+  #         - src: ...
+  #     two_columns_level: 3
+      
+  #     render_js: true
+  #     headless_chrome_path: headless-chromium
+      
+  #     output_path: any-place/document.pdf
+  #     enabled_if_env: ENABLE_PDF_EXPORT
+      
+  #     debug_html: true
+  #     show_anchors: true
+  #     verbose: true

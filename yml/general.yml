@@ -1,0 +1,14 @@
+# Site Info
+site_name: All-encompassing Competitive Editorial Slayer
+site_author: Vo Hoang Anh [SPyofgame]
+site_description: > 
+  The goal of this project is to provide the knowledge base for various of algorithms and data structures; 
+  especially popular, well-known or classical in field of competitive programming and algorithmic training.
+  We will also gradually add more contests, problems and lessons of various topics for practicing and training.
+  Our content contains articiles with depth and details, interactive illustration, comprehensible illustration.
+site_url: https://old.cp4cpp.com/
+
+# Repo Info
+repo_name: ACES
+repo_url: https://gitlab.com/spectiar2k/es.ac.vn/
+edit_uri: main/

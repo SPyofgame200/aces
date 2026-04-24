@@ -1,0 +1,30 @@
+## Note: it requires config_requirement to work, and have 2 spaces indent
+## Focus: This file only includes the configs that 
+##             ask the users consent before collecting cookie
+## End of note
+## </>
+  consent:
+    title: Cookie consent
+    description: >- 
+      Our site enables script (<a href="https://www.youtube.com/watch?v=I01XMRo2ESg&ab_channel=DigitalPower" title="Youtube: What is a cookie?">cookies</a>)
+      that is able to read, store and write information on your browser  and in your device to recognize
+      your repeated visits and preferences, as well as to measure the effectiveness of our documentation and
+      whether users find what they're searching for. The information processed by this script includes data
+      relating to you which may include personal identifiers (IP address, session details, browsing activity). <br> 
+      
+      We use this information for various purposes: deliver content, maintain security, enable user
+      choice, improve our sites, and mainly for education purposes. We strive to enhance your experience
+      on our site, <b>by giving your consent, you're supporting a better website for everyone</b>. <br>
+      
+      We respect your choice regarding the use of cookies and provide you with the option to reject 
+      them at any time through a dedicated button, without any obligation to use them. However, please
+      note that some interactive features of our website may not work as intended without cookies.
+    cookies:
+      analytics:
+        name: Google Analytics
+        checked: false
+      custom: ACES
+    actions:
+      - accept
+      - reject
+      - manage 

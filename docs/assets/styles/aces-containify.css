@@ -1,0 +1,97 @@
+.containify {
+    width: 100%;
+    top: -1.27em;
+    padding-bottom: 2.7em;
+    position: relative;
+    display: inline-block;
+    justify-content: space-between;
+}
+
+.containify .containify-container {
+    position: relative;
+}
+
+.containify-container .containify-open,
+.containify-container .containify-close {
+    height: 10em;
+    width: 100%;
+    transition: 0.27s;
+}
+
+.containify-container .containify-close {
+    position: relative;
+    background: rgba(27, 27, 27, 0.27);
+    display: block;
+    justify-content: center;
+    align-items: center;
+    z-index: 1;
+    transform: translateY(7.5em);
+}
+
+.containify-close {
+    border-radius: 10%;
+}
+
+.containify-container:hover .containify-close {
+    background: linear-gradient(to bottom left, rgba(27, 27, 27, 0.72) 0%, rgba(227, 227, 227, 0.72));
+    transform: translateY(5em);
+}
+
+.containify-container:not(:hover) .containify-close {
+    opacity: 1;
+}
+
+.containify-container:hover .containify-close {
+    opacity: 0.72;
+    transition: 0.27s;
+}
+
+.containify-title {
+    padding: 0;
+    color: #fff;
+    text-align: center;
+    font-size: 1.27em;
+    transform: translateY(-1em);
+}
+
+.containify-content {
+    text-align: center;
+    justify-content: center;
+}
+
+.containify-container:not(:hover) .containify-content {
+    opacity: 0;
+    transition: 0.27s;
+}
+
+.containify-container .containify-open {
+    position: relative;
+    background: transparent;
+    display: inline-block;
+    justify-content: center;
+    align-items: center;
+    padding: 2em;
+    box-sizing: border-box;
+    box-shadow: 0 2em 7em rgba(0, 0, 0, 0.27);
+    transform: translateY(-2.5em);
+}
+
+.containify-container:hover .containify-open {
+    transform: translateY(5em);
+    border-radius: 10% 10% 27% 27%;
+}
+
+.containify-open {
+    border-radius: 11% 11% 27%/72% 27%;
+}
+
+.containify-represent {
+    text-align: center;
+    justify-content: center;
+}
+
+.containify-icon {
+    text-align: center;
+    justify-content: center;
+    font-size: 5em;
+}

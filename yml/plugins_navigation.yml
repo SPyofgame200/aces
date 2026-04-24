@@ -1,0 +1,55 @@
+## Note: in order to use other plugins, this file must be used first
+## Focus: This file should only include the plugins that
+##            customize the pages
+##            blogs related features
+## End of note 
+## </>
+# ----------------------------------------------------------------
+# https://github.com/lukasgeiter/mkdocs-awesome-pages-plugin
+# -> pip install mkdocs-awesome-pages-plugin
+#
+# An MkDocs plugin that simplifies configuring page titles and their order
+# The awesome-pages plugin allows you to
+#     customize how your pages show up in the navigation of your MkDocs 
+#     without having to configure the full structure in your mkdocs.yml. 
+# It gives you detailed control using a small configuration file 
+#     directly placed in the relevant directory of your documentation.
+# This plugin won't do anything if your mkdocs.yml defines a nav or pages entry. 
+# To make use of the features listed below, 
+#     you'll either have to remove the entry completely or add a ... entry to it.
+# For example, to match only the Markdown files starting with introduction-.
+#     ```
+#     nav:
+#         - ... | introduction-*.md
+#         - ...
+#         - summary.md
+#     ```
+  - awesome-pages
+# ----------------------------------------------------------------
+# https://github.com/oprypin/mkdocs-literate-nav
+# -> pip install mkdocs-literate-nav
+#
+# Plugin for MkDocs to specify the navigation in Markdown instead of YAML
+  # - literate-nav:
+  #     nav_file: summary.md
+# ----------------------------------------------------------------
+# https://newtab.kubaandrysek.cz/
+# -> pip install mkdocs-open-in-new-tab
+#
+# This plugin adds JS code to open outgoing links and PDFs in a new tab.
+# The automatic opening of links in a new tab is a common feature of modern websites. 
+# It is also a good practice for accessibility. 
+# However, it is not a default behavior of Markdown. 
+# This plugin adds a JavaScript code to your website 
+#     that opens external links and PDFs in a new tab.
+  - open-in-new-tab
+# ----------------------------------------------------------------
+# https://github.com/mkdocs/mkdocs-redirects
+# -> pip install mkdocs-redirects 
+#
+# Plugin for mkdocs to create page redirects (e.g. for moved/renamed pages)
+  - redirects:
+        redirect_maps: {}
+            # 'old.md': 'new.md'
+            # 'old/file.md': 'new/file.md'
+            # 'some_file.md': 'http://external.url.com/foobar'

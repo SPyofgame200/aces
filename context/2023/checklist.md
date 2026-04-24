@@ -1,0 +1,47 @@
+# CP4CPP Context 2023 Checklist
+
+Research date: 2026-04-19.
+
+## Planning
+
+- [x] Define year scope for `2023`.
+- [x] Preserve original context files instead of moving them.
+- [x] Generate required yearly files.
+- [x] Mark MkDocs 2.0 as migration risk, not settled collapse.
+
+## Research
+
+- [x] Use existing CP4CPP context research as local evidence.
+- [x] Use existing MkDocs yearly and monthly research as ecosystem evidence.
+- [x] Use primary source anchors for current MkDocs, Material, Zensical, and catalog status.
+- [x] Keep credential-like config comments out of generated yearly files.
+
+Monthly coverage:
+
+- [x] January 2023: checked in existing monthly timeline; evidence entries counted: 34.
+- [x] February 2023: checked in existing monthly timeline; evidence entries counted: 27.
+- [x] March 2023: checked in existing monthly timeline; evidence entries counted: 37.
+- [x] April 2023: checked in existing monthly timeline; evidence entries counted: 28.
+- [x] May 2023: checked in existing monthly timeline; evidence entries counted: 23.
+- [x] June 2023: checked in existing monthly timeline; evidence entries counted: 25.
+- [x] July 2023: checked in existing monthly timeline; evidence entries counted: 40.
+- [x] August 2023: checked in existing monthly timeline; evidence entries counted: 32.
+- [x] September 2023: checked in existing monthly timeline; evidence entries counted: 33.
+- [x] October 2023: checked in existing monthly timeline; evidence entries counted: 23.
+- [x] November 2023: checked in existing monthly timeline; evidence entries counted: 24.
+- [x] December 2023: checked in existing monthly timeline; evidence entries counted: 24.
+
+## Analyze
+
+- [x] Separate historical release data from CP4CPP adoption decisions.
+- [x] Prefer conservative dependency decisions for the current CP4CPP site.
+- [x] Mark future work where a month or package cannot be confirmed yet.
+- [x] Preserve recent-year detail for 2026, 2025, 2024, and 2023.
+
+## Refine
+
+- [ ] Re-run the monthly evidence refresh after new releases.
+- [ ] Re-check MkDocs 2.0 official status before changing dependency pins.
+- [ ] Re-check Zensical compatibility before planning a migration.
+- [ ] Re-check Material, Python-Markdown, PyMdown, and mkdocstrings Python requirements before CI changes.
+- [ ] Convert useful topics from `topics.md` into project tasks only after they match CP4CPP's nav needs.

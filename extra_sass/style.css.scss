@@ -1,0 +1,583 @@
+@media screen {
+// Theme: Smoothlight
+// Style: Neumorphism
+// Block: Rounded Box
+[data-md-color-scheme="light"] {
+    /* Header (Sticky) */
+    /* =============== */
+    .md-header {
+        padding-right: 1em;
+        box-shadow: 0 0 1px rgb(255, 255, 255), 0 0 2px rgb(255, 255, 255), 0 0 3px rgb(255, 255, 255);
+        margin-bottom: 0.1em;
+    }
+
+    --md-typeset-a-color: hsl(227, 100%, 50%);
+    /* Header (Static) */
+    /* =============== */
+    .md-tabs__link {
+        margin-top: 1em;
+    }
+
+    .md-container .md-grid .md-tabs__list {
+        margin-bottom: 0.3em;
+    }
+    /* Table of Content */
+    /* ================ */
+    .md-nav__link.md-nav__link--passed.md-nav__link--active::after {
+        background: url('data:image/svg+xml,%3Csvg xmlns="http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg" width="16" height="16" viewBox="0 0 128 128"%3E%3Cpath fill="%2378a3ad" d="M48.18 74.22c.58-.62 1.17-1.22 1.81-1.77c1.85-1.6 6.67-5.33 9.33-3.85c1.57.87 1.39 3.88.84 5.14c-1.38 3.11-4.97 5.77-7.15 8.37c-1.72 2.07-3.8 3.92-5.67 5.85c-3.02 3.1-5.89 6.59-9.15 9.43l-26.07 22.72l-2.09-2.02l21.91-26.78c4.12-4.25 8.24-8.51 12.37-12.76c1.32-1.37 2.55-2.91 3.87-4.33z"%2F%3E%3Ccircle cx="75.8" cy="50.05" r="42.17" fill="%23fcc21b"%2F%3E%3Cpath fill="%23fff" d="M73.59 32.1c0 6.69-5.42 12.11-12.12 12.11c-6.69 0-12.11-5.42-12.11-12.11s5.42-12.11 12.11-12.11c6.7-.01 12.12 5.42 12.12 12.11zm30.72 12.03c-2.49 1.75-2.61 6.12-3.33 8.86c-4.15 15.83-18.1 27.86-34.75 27.86c-2.47 0-3.82.92-1.24 2.35c3.02 1.66 7.48 1.84 10.81 1.84c2.95 0 5.9-.37 8.76-1.11c8.59-2.21 16.13-7.75 20.87-15.25c2.38-3.78 4.03-8.01 4.82-12.41c.41-2.27.33-4.32.32-6.57c-.02-2.13-.13-4.73-2.06-6.08c-1.22-.83-3.08-.27-4.2.51z"%2F%3E%3C%2Fsvg%3E');
+    }
+}
+// End Light Theme
+// Theme: Dark
+// Style: Neon
+// Block: Wavy
+// Front Ground: Purple    | Firebrick
+//  Back Ground: Gray Blue | Slategray
+[data-md-color-scheme="slate"] {
+    /* Header (Sticky) */
+    /* =============== */
+    .md-nav__container .md-nav__link .md-ellipsis {
+        color: hsl(0, 0%, 50%);
+    }
+
+    .md-header {
+        margin-right: 1em;
+        border-radius: 0px 0px 27px 0px;
+        border-bottom-color: rgb(127, 0, 127);
+        box-shadow: 0 0 1px rgba(255, 255, 255, 1), 0 0 2px rgba(255, 255, 255, 0.98), 0 0 3px rgba(255, 255, 255, 0.94), 0 0 5px rgba(127, 0, 127, 0.88), 0 0 8px rgba(127, 0, 127, 0.80), 0 0 13px rgba(127, 0, 127, 0.7), 0 0 21px rgba(127, 0, 127, 0.58), 0 0 31em rgba(127, 0, 127, 0.44), 0 0 55em rgba(127, 0, 127, 0.28), 0 0 89em rgba(127, 0, 127, 0.1);
+        border-bottom-style: solid;
+        border-bottom-width: 2px;
+    }
+
+    .md-header__title {
+        color: hsl(272, 72%, 72%);
+    }
+
+    .md-header__title--active {
+        color: #ff5555;
+    }
+
+    .md-header__title--active > .md-ellipsis::before {
+        content: "Topic: ";
+    }
+
+    .md-header--shadow {
+        margin-left: 0px;
+        margin-right: 1em;
+        box-shadow: 0 0 1px #fff, 0 0 2px #fff, 0 0 3px rgb(127, 0, 127), 0 0 4px rgb(127, 0, 127), 0 0 5px rgb(127, 0, 127);
+        transition: transform 0.27s cubic-bezier(0.1, 0.7, 0.1, 1) box-shadow 0.27s;
+    }
+    /* Header (Static) */
+    /* =============== */
+    .md-container > .md-tabs {
+        max-width: 95%;
+        border-radius: 0px 0px 50%/100px 0px;
+    }
+
+    .md-container .md-grid .md-tabs__list {
+        margin-bottom: 0.3em;
+    }
+    /* Table of Content */
+    /* ================ */
+    .md-nav__link.md-nav__link--passed.md-nav__link--active::after {
+        background: url('data:image/svg+xml,%3Csvg xmlns="http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg" width="16" height="16" viewBox="0 0 128 128"%3E%3Cpath fill="%2378a3ad" d="M48.18 74.22c.58-.62 1.17-1.22 1.81-1.77c1.85-1.6 6.67-5.33 9.33-3.85c1.57.87 1.39 3.88.84 5.14c-1.38 3.11-4.97 5.77-7.15 8.37c-1.72 2.07-3.8 3.92-5.67 5.85c-3.02 3.1-5.89 6.59-9.15 9.43l-26.07 22.72l-2.09-2.02l21.91-26.78c4.12-4.25 8.24-8.51 12.37-12.76c1.32-1.37 2.55-2.91 3.87-4.33z"%2F%3E%3Ccircle cx="75.8" cy="50.05" r="42.17" fill="%23fcc21b"%2F%3E%3Cpath fill="%23fff" d="M73.59 32.1c0 6.69-5.42 12.11-12.12 12.11c-6.69 0-12.11-5.42-12.11-12.11s5.42-12.11 12.11-12.11c6.7-.01 12.12 5.42 12.12 12.11zm30.72 12.03c-2.49 1.75-2.61 6.12-3.33 8.86c-4.15 15.83-18.1 27.86-34.75 27.86c-2.47 0-3.82.92-1.24 2.35c3.02 1.66 7.48 1.84 10.81 1.84c2.95 0 5.9-.37 8.76-1.11c8.59-2.21 16.13-7.75 20.87-15.25c2.38-3.78 4.03-8.01 4.82-12.41c.41-2.27.33-4.32.32-6.57c-.02-2.13-.13-4.73-2.06-6.08c-1.22-.83-3.08-.27-4.2.51z"%2F%3E%3C%2Fsvg%3E');
+    }
+}
+// End Slate Theme
+// Theme: ACES glass
+// Style: transparent glass
+// Block: smooth fluid
+[data-md-color-scheme="aces"] {
+    --md-default-fg-color: hsla(227, 27%, 95%, 1);
+    --md-default-fg-color--light: hsla(227, 27%, 90%, 0.75);
+    --md-default-fg-color--lighter: hsla(227, 27%, 90%, 0.5);
+    --md-default-fg-color--lightest: hsla(227, 27%, 90%, 0.25);
+    --md-default-bg-color: transparent;
+    --md-default-bg-color--light: transparent;
+    --md-default-bg-color--lighter: transparent;
+    --md-default-bg-color--lightest: transparent;
+    --md-primary-fg-color: transparent;
+    --md-accent-fg-color: hsl(28, 100%, 58%);
+    --md-typeset-a-color: hsla(227, 85%, 82%, 1);
+    --md-typeset-color: hsla(227, 27%, 92%, 1);
+    --md-code-fg-color: hsla(227, 27%, 90%, 1);
+    --md-code-bg-color: hsla(227, 27%, 11%, 0.2);
+    --md-footer-bg-color: hsla(227, 15%, 12%, 0.72);
+    --md-footer-bg-color--dark: hsla(227, 15%, 8%, 0.9);
+    --md-admonition-bg-color: hsla(227, 35%, 12%, 0.42);
+    --md-admonition-fg-color: var(--md-default-fg-color);
+
+    .md-main {
+        background:
+            radial-gradient(ellipse at 0% 100%, hsla(185, 35%, 45%, 0.35) 0%, hsla(185, 35%, 45%, 0) 28%),
+            linear-gradient(to bottom, hsla(198, 76%, 54%, 0.22), hsla(240, 28%, 20%, 0.5)),
+            linear-gradient(135deg, hsl(0, 58%, 25%), hsl(218, 80%, 19%));
+        background-size: 400% 400%;
+        animation: md-gradient 27s ease-in-out infinite;
+    }
+
+    .md-container,
+    .md-content,
+    .md-content__inner,
+    .md-sidebar,
+    .md-sidebar__scrollwrap {
+        background: transparent;
+    }
+
+    .md-header {
+        background: transparent;
+        box-shadow: none;
+    }
+
+    .md-header__inner {
+        background:
+            linear-gradient(
+                30deg,
+                hsla(250, 100%, 17%, 0.72),
+                hsla(272, 100%, 17%, 0.72),
+                hsla(222, 100%, 17%, 0.72),
+                hsla(292, 100%, 17%, 0.72)
+            );
+        background-size: 400% 400%;
+        animation: md-gradient 72s ease-out infinite;
+        backdrop-filter: blur(3px);
+        transition: background 0.3s ease, backdrop-filter 0.3s ease;
+    }
+
+    .md-tabs {
+        background:
+            linear-gradient(
+                30deg,
+                hsla(250, 100%, 17%, 0.72),
+                hsla(272, 100%, 17%, 0.72),
+                hsla(222, 100%, 17%, 0.72),
+                hsla(292, 100%, 17%, 0.72)
+            );
+        background-size: 400% 400%;
+        animation: md-gradient 72s ease-in-out infinite;
+    }
+
+    .md-container .md-grid .md-tabs__list,
+    .md-header__inner .md-header__button:not(.md-logo),
+    .md-search__form,
+    .md-nav__title,
+    .md-nav__link--active,
+    .md-typeset table:not([class]) {
+        background: hsla(0, 0%, 100%, 0.1);
+        border-top: 1px solid hsla(0, 0%, 100%, 0.18);
+        border-left: 1px solid hsla(0, 0%, 100%, 0.18);
+        border-radius: 8px;
+        backdrop-filter: blur(7px);
+        box-shadow: 0 0.45rem 1.25rem hsla(227, 72%, 5%, 0.2);
+    }
+
+    .md-search__form:hover,
+    .md-search__form:focus-within {
+        background: hsla(0, 0%, 100%, 0.16);
+    }
+
+    .md-search__inner {
+        padding: 0;
+    }
+
+    .md-header__source {
+        margin-right: 1em;
+    }
+
+    .md-subhead {
+        position: absolute;
+        top: 1em;
+        left: 1em;
+        height: 2em;
+        z-index: -1;
+        border-radius: 50%;
+        background: linear-gradient(-45deg, rgb(227, 227, 90), rgba(100, 227, 127, 0));
+        filter: drop-shadow(0 0 0.6em rgb(227, 227, 127));
+        animation:
+            tailStar 27s ease-in-out infinite,
+            headStar 27s ease-in-out infinite;
+    }
+
+    .md-tabs__link {
+        margin-top: 0.3em;
+    }
+
+    .md-container .md-grid .md-tabs__list {
+        margin-left: 1.45em;
+        margin-top: 0.8em;
+        margin-bottom: 1em;
+        min-height: 3.3em;
+        position: relative;
+        z-index: 3;
+    }
+
+    :hover > .md-code__nav {
+        background-color: transparent;
+    }
+
+    img[src$="#only-light"],
+    img[src$="#gh-light-mode-only"] {
+        display: initial;
+    }
+
+    img[src$="#only-dark"],
+    img[src$="#gh-dark-mode-only"] {
+        display: none;
+    }
+}
+
+@each $name, $color in (
+    "pink": hsl(340, 81%, 63%),
+    "purple": hsl(291, 43%, 63%),
+    "deep-purple": hsl(262, 63%, 70%),
+    "indigo": hsl(219, 56%, 63%),
+    "teal": hsl(174, 100%, 40%),
+    "green": hsl(122, 39%, 60%),
+    "deep-orange": hsl(14, 100%, 73%),
+    "brown": hsl(16, 45%, 60%),
+    "grey": hsl(219, 56%, 63%),
+    "blue-grey": hsl(219, 56%, 63%),
+    "white": hsl(219, 56%, 63%),
+    "black": hsl(219, 56%, 63%)
+) {
+    [data-md-color-scheme="aces"][data-md-color-primary="#{$name}"] {
+        --md-typeset-a-color: #{$color};
+    }
+}
+
+@keyframes md-gradient {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    25% {
+        background-position: 25% 75%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    75% {
+        background-position: 25% 75%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+@keyframes tailStar {
+    0% {
+        width: 5vw;
+    }
+
+    4% {
+        width: 9vw;
+    }
+
+    10% {
+        width: 12vw;
+    }
+
+    15% {
+        width: 14vw;
+    }
+
+    25% {
+        width: 15vw;
+    }
+
+    27% {
+        width: 22vw;
+    }
+
+    70% {
+        width: 15vw;
+    }
+
+    80% {
+        width: 8vw;
+    }
+
+    90% {
+        width: 2vw;
+    }
+
+    100% {
+        width: 0;
+    }
+}
+
+@keyframes headStar {
+    0% {
+        transform: translateX(-10vw);
+    }
+
+    4% {
+        transform: translateX(10vw);
+    }
+
+    10% {
+        transform: translateX(60vw);
+    }
+
+    15% {
+        transform: translateX(69vw);
+    }
+
+    25% {
+        transform: translateX(100vw);
+    }
+
+    27% {
+        transform: translateX(200vw);
+    }
+
+    70% {
+        transform: translateX(100vw);
+    }
+
+    80% {
+        transform: translateX(5vw);
+    }
+
+    90% {
+        transform: translateX(0);
+    }
+
+    100% {
+        transform: translateX(-10vw);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    [data-md-color-scheme="aces"] .md-main,
+    [data-md-color-scheme="aces"] .md-header__inner,
+    [data-md-color-scheme="aces"] .md-tabs,
+    [data-md-color-scheme="aces"] .md-subhead {
+        animation: none;
+    }
+
+    [data-md-color-scheme="aces"] .md-subhead {
+        display: none;
+    }
+}
+
+// Theme: ACES-night
+// Style: Parallax
+// Block: Sparkle
+// Front Ground:
+//  Back Ground:
+[data-md-color-scheme="acesnight"] {
+    /*      Global     */
+    /* =============== */
+    @function star-effect ($n) {
+        $shadow: '#{random(555)}em #{random(555)}em #FFF';
+
+        @for $i from 1 through $n {
+            $shadow: '#{$shadow} , #{random(555)}em #{random(555)}em #FFF';
+        }
+
+        @return unquote($shadow);
+    }
+
+    .md-parallax1, .md-parallax2, .md-parallax3 {
+        background: transparent;
+    }
+
+    .md-parallax1 {
+        width: 0.027em;
+        height: 0.027em;
+        box-shadow: star-effect(777);
+        animation: animStar 127s ease-in infinite;
+    }
+
+    .md-parallax2 {
+        width: 0.127em;
+        height: 0.127em;
+        box-shadow: star-effect(333);
+        animation: animStar 227s linear infinite;
+    }
+
+    .md-parallax3 {
+        width: 0.227em;
+        height: 0.227em;
+        box-shadow: star-effect(111);
+        animation: animStar 272s ease-out infinite;
+    }
+
+    .md-parallax1::after {
+        box-shadow: star-effect(777);
+    }
+
+    .md-parallax2::after {
+        box-shadow: star-effect(333);
+    }
+
+    .md-parallax3::after {
+        box-shadow: star-effect(111);
+    }
+
+    @keyframes animStar {
+        from {
+            transform: translateY(-272em); /* transform: translateX( em); */
+        }
+
+        to {
+            transform: translateY( 272em); /* transform: translateX(272em); */
+        }
+    }
+
+    ;
+    /* Header (Sticky) */
+    /* =============== */
+
+    .md-search__form {
+        background-color: transparent;
+    }
+
+    .md-search__form:hover {
+        background-color: hsla(227, 27%, 17%, 0.5);
+    }
+
+    .md-header__source {
+        margin-right: 0.9em;
+    }
+
+    .md-header__title .md-ellipsis {
+        color: hsl(200, 100%, 88%);
+    }
+
+    .md-header__title--active .md-ellipsis {
+        color: hsl(200, 100%, 50%);
+    }
+
+    .md-header__inner:not(:has(.md-header__title--active)) {
+        backdrop-filter: blur(5px);
+    }
+
+    .md-select__link,
+    .md-select__item {
+        backdrop-filter: blur(100px) !important;
+    }
+
+    .md-header__inner {
+        background: radial-gradient(ellipse at right, hsl(227, 27%, 17%) 0%, hsl(227, 27%, 7%) 100%);
+        background-size: 400% 400%;
+        transition: all 2s linear;
+        -moz-transition: all 2s linear;
+        -webkit-transition: all 2s linear;
+        -o-transition: all 2s linear;
+        backdrop-filter: blur(1px);
+    }
+
+    .md-header--shadow .md-header__inner {
+        background: none;
+    }
+    /* Header (Static) */
+    /* =============== */
+    /*      Main       */
+    /* =============== */
+
+    .md-container {
+        background: radial-gradient(ellipse at top, hsl(227, 27%, 17%) 0%, hsl(227, 27%, 7%) 100%);
+    }
+    /* Table of Content */
+    /* ================ */
+
+    .md-nav__link.md-nav__link--passed.md-nav__link--active::after {
+        background: url('data:image/svg+xml,%3Csvg xmlns="http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg" width="16" height="16" viewBox="0 0 128 128"%3E%3Cpath fill="%2382AEC0" d="M44.27 77.03c.62-.64 1.26-1.26 1.93-1.83c1.97-1.65 7.09-5.48 9.85-3.89c1.64.95 1.4 4.1.8 5.41c-1.49 3.24-5.31 5.97-7.64 8.67c-1.84 2.14-4.04 4.05-6.05 6.05c-3.2 3.21-6.27 6.81-9.74 9.74c-.01 0-21.31 17.99-26.56 22.43c-.66.56-1.63.51-2.24-.09c-.61-.61-.65-1.58-.1-2.24L26.95 94.7c4.39-4.39 8.79-8.79 13.18-13.19c1.41-1.41 2.74-3.02 4.14-4.48z"%2F%3E%3Cpath fill="%232F7889" d="M56.88 76.61c-.71-.89-1.48-1.77-2.32-2.62c-.88-.88-1.8-1.69-2.73-2.42c-2.22.93-4.47 2.65-5.63 3.63c-.67.56-1.31 1.18-1.93 1.83c-1.4 1.47-2.72 3.07-4.14 4.48c-1.33 1.33-2.67 2.67-4 4.01c0 0-.24 2.06 2.11 4.41c2.35 2.35 4.3 2.14 4.3 2.14c.21-.21.41-.42.62-.63c2-2 4.21-3.91 6.05-6.05c2.33-2.7 6.14-5.43 7.64-8.67c.01-.03.02-.08.03-.11z"%2F%3E%3Cpath fill="%23F44336" d="M40.81 81.59c-4.79-5.16-9.05-10.75-12.51-16.54c-1.46-2.44-3.36-7.29-3.94-11.96c-.67-5.32 3.26-10.16 8.6-10.64c6.54-.59 16.67-.37 24.02 5.06l23.65-23.65l23.65 23.64l-23.65 23.64c5.43 7.34 5.65 17.46 5.07 24c-.49 5.41-5.44 9.32-10.82 8.58c-4.88-.68-9.97-2.77-12.48-4.31c-7.74-4.74-15.15-10.89-21.59-17.82z"%2F%3E%3Cpath fill="%23F44336" d="m52.77 50.86l27.86-27.01s5.76 7.62 10.14 12.09c4.38 4.46 13.52 11.56 13.52 11.56L77.32 74.46s-9.94.92-17.34-6.48c-8.62-8.63-7.21-17.12-7.21-17.12z"%2F%3E%3Cpath fill="%23C62828" d="M65.96 56.15c1.2 8.92 4.49 13.92 6.22 15.43c2.79 2.41 6.75 1.26 8.45-.43l23.65-23.65s-9.14-7.09-13.52-11.56s-10.13-12.09-10.13-12.09L69.99 34.09c-1.87 1.8-3.13 4.15-3.53 6.71c-.52 3.39-1.51 7.88-.5 15.35z"%2F%3E%3Cpath fill="%23F44336" d="M78.87 5.52L68.38 16.01c-1.96 1.53-2.02 3.47-2.02 3.47c-1.08 6.02 4.8 17.13 14.9 27.24c10.11 10.11 21.22 15.98 27.24 14.9c0 0 1.6.13 3.14-1.69l10.82-10.82L78.87 5.52z"%2F%3E%3Cpath fill="%23F44336" d="M122.46 49.11c-4.28 4.86-18.05-1.46-30.09-13.5S74.29 10.1 78.87 5.52c4.58-4.58 17.93 1.59 30.09 13.5c11.76 11.51 17.88 25.12 13.5 30.09z"%2F%3E%3Cpath fill="%23FF7555" d="M53.34 51.32c-.08-3.85-7.76-8.46-12.51-4.53c-4.01 3.32-2.39 10.39-.34 14.1c2.27 4.11 5.49 7.92 9.71 9.98c4.23 2.07 10.1279.93 8.35-3.2c-2.97-5.48-5.03-8.08-5.21-16.35zm39.1-17.96c19.12 18.79 26.11 15.19 27.49 14.12c.98-.75 1.44-2.07 1.56-3.34c.32-3.34-1.89-9.3-3.53-12.17c-4.27-7.47-8.36-11.92-20.4-20.98c-5.32-4.01-13.16-6.34-15.81-4.01c-3.12 2.74-3.45 12.48 10.272 26.38z"%2F%3E%3C%2Fsvg%3E');
+    }
+    /* Buttons */
+    /* ======= */
+
+    :hover > .md-code__nav {
+        background-color: transparent;
+    }
+    /* Default color shades */
+    /* -------------------- */
+    --md-default-fg-color: hsla(227, 27%, 95%, 1);
+    --md-default-fg-color--light: hsla(227, 27%, 90%, 0.75);
+    --md-default-fg-color--lighter: hsla(227, 27%, 90%, 0.5);
+    --md-default-fg-color--lightest: hsla(227, 27%, 90%, 0.25);
+    --md-default-bg-color: transparent;
+    --md-default-bg-color--light: transparent;
+    --md-default-bg-color--lighter: transparent;
+    --md-default-bg-color--lightest: transparent;
+    --md-primary-fg-color: transparent;
+    /*   Code color shades  */
+    /* -------------------- */
+    --md-code-fg-color: hsla(227, 27%, 88%, 1);
+    --md-code-bg-color: hsla(227, 27%, 11%, 0.127);
+    --md-code-hl-color: red;
+    --md-code-hl-number-color: hsla(6, 74%, 63%, 1);
+    --md-code-hl-special-color: hsla(340, 83%, 66%, 1);
+    --md-code-hl-function-color: hsla(291, 57%, 65%, 1);
+    --md-code-hl-constant-color: hsla(250, 62%, 70%, 1);
+    --md-code-hl-keyword-color: hsla(219, 66%, 64%, 1);
+    --md-code-hl-string-color: hsla(150, 58%, 44%, 1);
+    --md-code-hl-name-color: var(--md-code-fg-color);
+    --md-code-hl-operator-color: var(--md-default-fg-color--light);
+    --md-code-hl-punctuation-color: var(--md-default-fg-color--light);
+    --md-code-hl-comment-color: var(--md-default-fg-color--light);
+    --md-code-hl-generic-color: var(--md-default-fg-color--light);
+    --md-code-hl-variable-color: var(--md-default-fg-color--light);
+    /* Typeset color shades */
+    /* -------------------- */
+    --md-typeset-kbd-color: hsla(227, 15%, 94%, 0.12);
+    --md-typeset-kbd-accent-color: hsla(227, 15%, 94%, 0.2);
+    --md-typeset-kbd-border-color: hsla(227, 15%, 14%, 1);
+    --md-typeset-mark-color: hsla(272, 27%, 27%, 0.3);
+    --md-typeset-a-color: hsla(227, 27%, 88%, 1);
+    --md-typeset-color: hsla(227, 27%, 88%, 1);
+    --md-typeset-table-color: hsla(227, 75%, 95%, 0.12);
+    --md-typeset-table-color--light: hsla(227, 75%, 95%, 0.035);
+    /* Admonition color shades */
+    /* ----------------------- */
+    --md-admonition-fg-color: var(--md-default-fg-color);
+    --md-admonition-bg-color: var(--md-default-bg-color);
+    /* Footer color shades */
+    /* ------------------- */
+    --md-footer-bg-color: hsla(227, 15%, 12%, 0.87);
+    --md-footer-bg-color--dark: hsla(227, 15%, 10%, 1);
+    /* Shadow depth */
+    /* ------------ */
+    --md-shadow-z1: 0 #{px2rem(1em)} #{px2rem(10px)} hsla(0, 0%, 0%, 0.2), 0 0 #{px2rem(1px)} hsla(0, 0%, 0%, 0.1);
+    --md-shadow-z2: 0 #{px2rem(1em)} #{px2rem(10px)} hsla(0, 0%, 0%, 0.3), 0 0 #{px2rem(1px)} hsla(0, 0%, 0%, 0.25);
+    --md-shadow-z3: 0 #{px2rem(1em)} #{px2rem(10px)} hsla(0, 0%, 0%, 0.4), 0 0 #{px2rem(1px)} hsla(0, 0%, 0%, 0.35);
+    /* Show Hide */
+    /* --------- */
+    // Show images for light mode
+    img[src$="#only-light"],
+    img[src$="#gh-light-mode-only"] {
+        display: initial;
+    }
+    // Show images for dark mode
+    img[src$="#only-dark"],
+    img[src$="#gh-dark-mode-only"] {
+        display: none;
+    }
+}
+
+// --------------------------------------------------------------------------
+
+// Adjust link colors for dark primary colors
+@each $name, $color in ( "pink": hsl(340, 81%, 63%), "purple": hsl(291, 43%, 63%), "deep-purple": hsl(262, 63%, 70%), "indigo": hsl(219, 56%, 63%), "teal": hsl(174, 100%, 40%), "green": hsl(122, 39%, 60%), "deep-orange": hsl(14, 100%, 73%), "brown": hsl(16, 45%, 60%),
+// Set neutral colors to indigo
+"grey": hsl(219, 56%, 63%), "blue-grey": hsl(219, 56%, 63%), "white": hsl(219, 56%, 63%), "black": hsl(219, 56%, 63%) ) {
+    [data-md-color-scheme="acesnight"][data-md-color-primary="#{$name}"] {
+        --md-typeset-a-color: #{$color};
+    }
+}
+
+// --------------------------------------------------------------------------
+
+// Switching in progress - disable all transitions temporarily
+[data-md-color-switching] *,
+[data-md-color-switching] *::before,
+[data-md-color-switching] *::after {
+    transition-duration: 0ms !important; // stylelint-disable-line
+}
+/// End ACES-Night Theme
+}

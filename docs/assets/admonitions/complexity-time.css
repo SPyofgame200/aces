@@ -1,0 +1,36 @@
+
+:root {
+  --md-admonition-icon--complexity-time: url('data:image/svg+xml,%3Csvg xmlns="http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg" width="24" height="24" viewBox="0 0 24 24"%3E%3Cpath fill="currentColor" d="M10.75 8c-.41 0-.75.34-.75.75v4.69c0 .35.18.67.47.85l3.64 2.24a.713.713 0 1 0 .74-1.22L11.5 13.3V8.75c0-.41-.34-.75-.75-.75z"%2F%3E%3Cpath fill="currentColor" d="M17.92 12A6.957 6.957 0 0 1 11 20c-3.9 0-7-3.1-7-7s3.1-7 7-7c.7 0 1.37.1 2 .29V4.23c-.64-.15-1.31-.23-2-.23c-5 0-9 4-9 9s4 9 9 9a8.963 8.963 0 0 0 8.94-10h-2.02z"%2F%3E%3Cpath fill="currentColor" d="M22 5h-2V3c0-.55-.45-1-1-1s-1 .45-1 1v2h-2c-.55 0-1 .45-1 1s.45 1 1 1h2v2c0 .55.45 1 1 1s1-.45 1-1V7h2c.55 0 1-.45 1-1s-.45-1-1-1z"%2F%3E%3C%2Fsvg%3E')
+}
+.md-typeset .admonition.complexity-time,
+.md-typeset details.complexity-time {
+border-color: rgb(172, 172, 172);
+}
+.md-typeset .complexity-time > .admonition-title,
+.md-typeset .complexity-time > summary {
+background-color: rgba(172, 172, 172, 0.1);
+}
+.md-typeset .complexity-time > .admonition-title::before,
+.md-typeset .complexity-time > summary::before {
+background-color: rgb(172, 172, 172);  
+-webkit-mask-image: var(--md-admonition-icon--complexity-time);
+      mask-image: var(--md-admonition-icon--complexity-time);
+}
+
+:root {
+  --md-admonition-icon--time: url('data:image/svg+xml,%3Csvg xmlns="http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg" width="24" height="24" viewBox="0 0 24 24"%3E%3Cpath fill="currentColor" d="M10.75 8c-.41 0-.75.34-.75.75v4.69c0 .35.18.67.47.85l3.64 2.24a.713.713 0 1 0 .74-1.22L11.5 13.3V8.75c0-.41-.34-.75-.75-.75z"%2F%3E%3Cpath fill="currentColor" d="M17.92 12A6.957 6.957 0 0 1 11 20c-3.9 0-7-3.1-7-7s3.1-7 7-7c.7 0 1.37.1 2 .29V4.23c-.64-.15-1.31-.23-2-.23c-5 0-9 4-9 9s4 9 9 9a8.963 8.963 0 0 0 8.94-10h-2.02z"%2F%3E%3Cpath fill="currentColor" d="M22 5h-2V3c0-.55-.45-1-1-1s-1 .45-1 1v2h-2c-.55 0-1 .45-1 1s.45 1 1 1h2v2c0 .55.45 1 1 1s1-.45 1-1V7h2c.55 0 1-.45 1-1s-.45-1-1-1z"%2F%3E%3C%2Fsvg%3E')
+}
+.md-typeset .admonition.time,
+.md-typeset details.time {
+border-color: rgb(172, 172, 172);
+}
+.md-typeset .time > .admonition-title,
+.md-typeset .time > summary {
+background-color: rgba(172, 172, 172, 0.1);
+}
+.md-typeset .time > .admonition-title::before,
+.md-typeset .time > summary::before {
+background-color: rgb(172, 172, 172);  
+-webkit-mask-image: var(--md-admonition-icon--time);
+      mask-image: var(--md-admonition-icon--time);
+}

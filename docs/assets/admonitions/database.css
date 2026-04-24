@@ -1,0 +1,18 @@
+:root {
+  --md-admonition-icon--database: url('data:image/svg+xml,%3Csvg xmlns="http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg" width="32" height="32" viewBox="0 0 32 32"%3E%3Cpath fill="currentColor" d="M24 3H8a2 2 0 0 0-2 2v22a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2Zm0 2v6H8V5ZM8 19v-6h16v6Zm0 8v-6h16v6Z"%2F%3E%3Ccircle cx="11" cy="8" r="1" fill="currentColor"%2F%3E%3Ccircle cx="11" cy="16" r="1" fill="currentColor"%2F%3E%3Ccircle cx="11" cy="24" r="1" fill="currentColor"%2F%3E%3C%2Fsvg%3E')
+}
+.md-typeset .admonition.database,
+.md-typeset details.database {
+border-color: rgb(141, 43, 1);
+background-color: rgba(0, 43, 141, 0.027);
+}
+.md-typeset .database > .admonition-title,
+.md-typeset .database > summary {
+background-color: rgba(141, 43, 0, 0.127);
+}
+.md-typeset .database > .admonition-title::before,
+.md-typeset .database > summary::before {
+background-color: rgb(141, 43, 0);  
+-webkit-mask-image: var(--md-admonition-icon--database);
+        mask-image: var(--md-admonition-icon--database);
+}

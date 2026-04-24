@@ -1,0 +1,749 @@
+{
+  "research_date": "2026-04-19",
+  "source": "PyPI JSON release metadata for packages marked latest=2026 in context/ai_research_mkdocs_2026_catalog.md",
+  "packages_checked": [
+    "mkdocs-material",
+    "mkdocs-kpn",
+    "mkdocs-zettelkasten",
+    "mkdocs-simple-blog",
+    "mkdocs-terminal",
+    "mkdocs-dracula-theme",
+    "mkdocs-shadcn",
+    "mkdocstrings",
+    "mkdocs-typer2",
+    "mkdocstrings-python",
+    "mkdocstrings-matlab",
+    "mkdocs-rss-plugin",
+    "mkdocs-build-plantuml-plugin",
+    "mkdocs-kroki-plugin",
+    "plantuml-markdown",
+    "mkdocs-d2-plugin",
+    "mkdocs-badges",
+    "mkdocs-obsidian-interactive-graph-plugin",
+    "mkdocs-gen-files",
+    "mkdocs-jupyter",
+    "termynal",
+    "mkdocs-placeholder-plugin",
+    "mkdocs-data-plugin",
+    "mkdocs-recently-updated-docs",
+    "mkdocs-document-dates",
+    "mkdocs-git-revision-date-localized-plugin",
+    "mkdocs-enumerate-headings-plugin",
+    "mkdocs-minify-html-plugin",
+    "mkdocs-swagger-ui-tag",
+    "mkdocs-licenseinfo",
+    "mkdocs-asciinema-player",
+    "mkdocs-copy-to-llm",
+    "mkdocs-static-i18n",
+    "mkdocs-autorefs",
+    "mkdocs-addresses",
+    "mkdocs-redirects",
+    "mkdocs-htmlproofer-plugin",
+    "mkdocs-alias-plugin",
+    "mkdocs-link-marker",
+    "mkdocs-backlinks-section-plugin",
+    "pymdown-extensions",
+    "mkdocs-section-index",
+    "mkdocs-literate-nav",
+    "mkdocs-categories-plugin",
+    "mkdocs-live-edit-plugin",
+    "mkdocs-spellcheck",
+    "mkdocs-code-validator",
+    "mkdocs-simple-plugin",
+    "mike",
+    "mkdocs-techdocs-core",
+    "mkdocs-same-dir",
+    "mkdocs-note",
+    "mkdocs-codeinclude-plugin",
+    "mkdocs-include-markdown-plugin"
+  ],
+  "month_release_versions": {
+    "1": [
+      {
+        "package": "mkdocs-rss-plugin",
+        "version": "1.17.8",
+        "date": "2026-01-05"
+      },
+      {
+        "package": "mkdocs-rss-plugin",
+        "version": "1.17.9",
+        "date": "2026-01-05"
+      },
+      {
+        "package": "mkdocs-alias-plugin",
+        "version": "0.10.0",
+        "date": "2026-01-07"
+      },
+      {
+        "package": "mkdocs-asciinema-player",
+        "version": "0.19.1",
+        "date": "2026-01-08"
+      },
+      {
+        "package": "mkdocs-alias-plugin",
+        "version": "0.10.1",
+        "date": "2026-01-09"
+      },
+      {
+        "package": "mkdocs-asciinema-player",
+        "version": "0.20.0",
+        "date": "2026-01-09"
+      },
+      {
+        "package": "mkdocs-asciinema-player",
+        "version": "1.1.0",
+        "date": "2026-01-09"
+      },
+      {
+        "package": "mkdocs-note",
+        "version": "3.1.0",
+        "date": "2026-01-10"
+      },
+      {
+        "package": "mkdocs-kroki-plugin",
+        "version": "1.2.0",
+        "date": "2026-01-12"
+      },
+      {
+        "package": "mkdocs-addresses",
+        "version": "0.5.6",
+        "date": "2026-01-14"
+      },
+      {
+        "package": "mkdocs-typer2",
+        "version": "0.1.7",
+        "date": "2026-01-14"
+      },
+      {
+        "package": "mkdocs-typer2",
+        "version": "0.1.8",
+        "date": "2026-01-14"
+      },
+      {
+        "package": "mkdocs-typer2",
+        "version": "0.2.0",
+        "date": "2026-01-15"
+      },
+      {
+        "package": "mkdocstrings",
+        "version": "1.0.1",
+        "date": "2026-01-19"
+      },
+      {
+        "package": "mkdocs-build-plantuml-plugin",
+        "version": "2.0.0",
+        "date": "2026-01-23"
+      },
+      {
+        "package": "mkdocs-htmlproofer-plugin",
+        "version": "1.4.1",
+        "date": "2026-01-23"
+      },
+      {
+        "package": "mkdocs-document-dates",
+        "version": "3.6.0",
+        "date": "2026-01-24"
+      },
+      {
+        "package": "mkdocs-recently-updated-docs",
+        "version": "1.4",
+        "date": "2026-01-24"
+      },
+      {
+        "package": "mkdocstrings",
+        "version": "1.0.2",
+        "date": "2026-01-24"
+      },
+      {
+        "package": "pymdown-extensions",
+        "version": "10.20.1",
+        "date": "2026-01-24"
+      },
+      {
+        "package": "mkdocs-include-markdown-plugin",
+        "version": "7.2.1",
+        "date": "2026-01-25"
+      },
+      {
+        "package": "mkdocs-terminal",
+        "version": "4.7.7",
+        "date": "2026-01-25"
+      },
+      {
+        "package": "mkdocs-terminal",
+        "version": "4.7.8",
+        "date": "2026-01-25"
+      },
+      {
+        "package": "mkdocs-git-revision-date-localized-plugin",
+        "version": "1.5.1",
+        "date": "2026-01-26"
+      },
+      {
+        "package": "mkdocs-badges",
+        "version": "0.5.2",
+        "date": "2026-01-29"
+      },
+      {
+        "package": "mkdocs-terminal",
+        "version": "4.8.0",
+        "date": "2026-01-31"
+      }
+    ],
+    "2": [
+      {
+        "package": "mkdocs-shadcn",
+        "version": "0.9.9",
+        "date": "2026-02-03"
+      },
+      {
+        "package": "mkdocstrings",
+        "version": "1.0.3",
+        "date": "2026-02-07"
+      },
+      {
+        "package": "mkdocs-note",
+        "version": "3.1.1",
+        "date": "2026-02-08"
+      },
+      {
+        "package": "mkdocstrings-matlab",
+        "version": "2.0.1",
+        "date": "2026-02-09"
+      },
+      {
+        "package": "mkdocstrings-python",
+        "version": "2.0.2",
+        "date": "2026-02-09"
+      },
+      {
+        "package": "mkdocs-alias-plugin",
+        "version": "0.10.2",
+        "date": "2026-02-10"
+      },
+      {
+        "package": "mkdocs-autorefs",
+        "version": "1.4.4",
+        "date": "2026-02-10"
+      },
+      {
+        "package": "mkdocs-obsidian-interactive-graph-plugin",
+        "version": "0.3.2",
+        "date": "2026-02-10"
+      },
+      {
+        "package": "mkdocs-spellcheck",
+        "version": "1.2.1",
+        "date": "2026-02-11"
+      },
+      {
+        "package": "mkdocs-document-dates",
+        "version": "3.6.1",
+        "date": "2026-02-12"
+      },
+      {
+        "package": "mkdocs-recently-updated-docs",
+        "version": "1.5",
+        "date": "2026-02-12"
+      },
+      {
+        "package": "mkdocs-categories-plugin",
+        "version": "0.6.0",
+        "date": "2026-02-14"
+      },
+      {
+        "package": "mkdocstrings-matlab",
+        "version": "2.0.2",
+        "date": "2026-02-15"
+      },
+      {
+        "package": "pymdown-extensions",
+        "version": "10.21",
+        "date": "2026-02-15"
+      },
+      {
+        "package": "mkdocs-kroki-plugin",
+        "version": "1.2.1",
+        "date": "2026-02-17"
+      },
+      {
+        "package": "mkdocs-zettelkasten",
+        "version": "0.4.3",
+        "date": "2026-02-17"
+      },
+      {
+        "package": "mkdocs-zettelkasten",
+        "version": "0.4.5",
+        "date": "2026-02-17"
+      },
+      {
+        "package": "mkdocs-material",
+        "version": "9.7.2",
+        "date": "2026-02-18"
+      },
+      {
+        "package": "mkdocs-codeinclude-plugin",
+        "version": "0.3.0",
+        "date": "2026-02-20"
+      },
+      {
+        "package": "mkdocs-codeinclude-plugin",
+        "version": "0.3.1",
+        "date": "2026-02-20"
+      },
+      {
+        "package": "mkdocs-static-i18n",
+        "version": "1.3.1",
+        "date": "2026-02-20"
+      },
+      {
+        "package": "mkdocs-zettelkasten",
+        "version": "0.5.0",
+        "date": "2026-02-20"
+      },
+      {
+        "package": "mkdocstrings-python",
+        "version": "2.0.3",
+        "date": "2026-02-20"
+      },
+      {
+        "package": "mkdocs-swagger-ui-tag",
+        "version": "0.8.0",
+        "date": "2026-02-22"
+      },
+      {
+        "package": "mkdocs-htmlproofer-plugin",
+        "version": "1.5.0",
+        "date": "2026-02-23"
+      },
+      {
+        "package": "mkdocs-build-plantuml-plugin",
+        "version": "2.1.0",
+        "date": "2026-02-24"
+      },
+      {
+        "package": "mkdocs-material",
+        "version": "9.7.3",
+        "date": "2026-02-24"
+      },
+      {
+        "package": "mkdocs-zettelkasten",
+        "version": "0.6.0",
+        "date": "2026-02-24"
+      },
+      {
+        "package": "mkdocs-zettelkasten",
+        "version": "0.6.1",
+        "date": "2026-02-24"
+      },
+      {
+        "package": "mkdocs-placeholder-plugin",
+        "version": "0.5.2.dev2",
+        "date": "2026-02-25"
+      },
+      {
+        "package": "mkdocs-recently-updated-docs",
+        "version": "1.6",
+        "date": "2026-02-25"
+      },
+      {
+        "package": "mkdocs-shadcn",
+        "version": "0.9.10",
+        "date": "2026-02-25"
+      },
+      {
+        "package": "mkdocs-placeholder-plugin",
+        "version": "0.5.2.dev3",
+        "date": "2026-02-26"
+      },
+      {
+        "package": "mkdocs-copy-to-llm",
+        "version": "0.2.9",
+        "date": "2026-02-27"
+      },
+      {
+        "package": "mkdocs-backlinks-section-plugin",
+        "version": "0.0.10",
+        "date": "2026-02-28"
+      },
+      {
+        "package": "mkdocstrings-matlab",
+        "version": "2.0.3",
+        "date": "2026-02-28"
+      }
+    ],
+    "3": [
+      {
+        "package": "mkdocs-kroki-plugin",
+        "version": "1.3.0",
+        "date": "2026-03-02"
+      },
+      {
+        "package": "mkdocs-document-dates",
+        "version": "3.7.0",
+        "date": "2026-03-03"
+      },
+      {
+        "package": "mkdocs-material",
+        "version": "9.7.4",
+        "date": "2026-03-03"
+      },
+      {
+        "package": "mkdocs-link-marker",
+        "version": "0.3.0",
+        "date": "2026-03-04"
+      },
+      {
+        "package": "mkdocs-live-edit-plugin",
+        "version": "0.4.0",
+        "date": "2026-03-04"
+      },
+      {
+        "package": "mkdocs-live-edit-plugin",
+        "version": "0.4.1",
+        "date": "2026-03-05"
+      },
+      {
+        "package": "mkdocs-shadcn",
+        "version": "0.10.0",
+        "date": "2026-03-05"
+      },
+      {
+        "package": "mkdocs-shadcn",
+        "version": "0.10.1",
+        "date": "2026-03-06"
+      },
+      {
+        "package": "mkdocs-simple-blog",
+        "version": "0.4.0",
+        "date": "2026-03-06"
+      },
+      {
+        "package": "mkdocs-simple-blog",
+        "version": "0.4.0.dev1",
+        "date": "2026-03-06"
+      },
+      {
+        "package": "mkdocs-simple-blog",
+        "version": "0.4.0.dev2",
+        "date": "2026-03-06"
+      },
+      {
+        "package": "mkdocs-simple-blog",
+        "version": "0.4.1",
+        "date": "2026-03-07"
+      },
+      {
+        "package": "mkdocs-simple-blog",
+        "version": "0.4.1.dev1",
+        "date": "2026-03-07"
+      },
+      {
+        "package": "mike",
+        "version": "2.1.4",
+        "date": "2026-03-08"
+      },
+      {
+        "package": "mkdocs-placeholder-plugin",
+        "version": "0.6.0",
+        "date": "2026-03-08"
+      },
+      {
+        "package": "mkdocs-alias-plugin",
+        "version": "0.11.0",
+        "date": "2026-03-10"
+      },
+      {
+        "package": "mkdocs-copy-to-llm",
+        "version": "0.2.10",
+        "date": "2026-03-10"
+      },
+      {
+        "package": "mkdocs-dracula-theme",
+        "version": "1.0.9",
+        "date": "2026-03-10"
+      },
+      {
+        "package": "mkdocs-dracula-theme",
+        "version": "1.0.9.dev1",
+        "date": "2026-03-10"
+      },
+      {
+        "package": "mkdocs-material",
+        "version": "9.7.5",
+        "date": "2026-03-10"
+      },
+      {
+        "package": "mkdocs-minify-html-plugin",
+        "version": "0.3.10",
+        "date": "2026-03-12"
+      },
+      {
+        "package": "mkdocs-simple-plugin",
+        "version": "4.0.0",
+        "date": "2026-03-12"
+      },
+      {
+        "package": "mkdocstrings-matlab",
+        "version": "2.0.4",
+        "date": "2026-03-15"
+      },
+      {
+        "package": "mkdocs-code-validator",
+        "version": "0.2.1",
+        "date": "2026-03-16"
+      },
+      {
+        "package": "mkdocs-gen-files",
+        "version": "0.6.1",
+        "date": "2026-03-16"
+      },
+      {
+        "package": "mkdocs-literate-nav",
+        "version": "0.6.3",
+        "date": "2026-03-16"
+      },
+      {
+        "package": "mkdocs-same-dir",
+        "version": "0.1.4",
+        "date": "2026-03-16"
+      },
+      {
+        "package": "mkdocs-section-index",
+        "version": "0.3.11",
+        "date": "2026-03-16"
+      },
+      {
+        "package": "termynal",
+        "version": "0.14.0",
+        "date": "2026-03-16"
+      },
+      {
+        "package": "mkdocs-material",
+        "version": "9.7.6",
+        "date": "2026-03-19"
+      },
+      {
+        "package": "mkdocs-shadcn",
+        "version": "0.10.2",
+        "date": "2026-03-19"
+      },
+      {
+        "package": "mkdocs-jupyter",
+        "version": "0.26.0",
+        "date": "2026-03-23"
+      },
+      {
+        "package": "mkdocs-jupyter",
+        "version": "0.26.1",
+        "date": "2026-03-24"
+      },
+      {
+        "package": "mkdocs-data-plugin",
+        "version": "0.3.0",
+        "date": "2026-03-25"
+      },
+      {
+        "package": "mkdocs-enumerate-headings-plugin",
+        "version": "0.7.0",
+        "date": "2026-03-26"
+      },
+      {
+        "package": "mkdocs-licenseinfo",
+        "version": "1.0.0",
+        "date": "2026-03-26"
+      },
+      {
+        "package": "mkdocstrings-matlab",
+        "version": "2.1.0",
+        "date": "2026-03-26"
+      },
+      {
+        "package": "mkdocs-kpn",
+        "version": "1.8.0",
+        "date": "2026-03-27"
+      },
+      {
+        "package": "mkdocs-kpn",
+        "version": "1.8.1",
+        "date": "2026-03-27"
+      },
+      {
+        "package": "mkdocs-kpn",
+        "version": "1.8.2",
+        "date": "2026-03-27"
+      },
+      {
+        "package": "mkdocs-kpn",
+        "version": "1.9.0",
+        "date": "2026-03-27"
+      },
+      {
+        "package": "mkdocs-document-dates",
+        "version": "3.7.1",
+        "date": "2026-03-28"
+      },
+      {
+        "package": "mkdocs-recently-updated-docs",
+        "version": "1.7",
+        "date": "2026-03-28"
+      },
+      {
+        "package": "mkdocs-redirects",
+        "version": "1.2.3",
+        "date": "2026-03-28"
+      },
+      {
+        "package": "mkdocs-document-dates",
+        "version": "3.7.2",
+        "date": "2026-03-29"
+      },
+      {
+        "package": "mkdocs-include-markdown-plugin",
+        "version": "7.2.2",
+        "date": "2026-03-29"
+      },
+      {
+        "package": "pymdown-extensions",
+        "version": "10.21.2",
+        "date": "2026-03-29"
+      },
+      {
+        "package": "mkdocs-document-dates",
+        "version": "3.7.3",
+        "date": "2026-03-30"
+      },
+      {
+        "package": "mkdocs-kpn",
+        "version": "1.9.1",
+        "date": "2026-03-30"
+      }
+    ],
+    "4": [
+      {
+        "package": "mkdocs-kroki-plugin",
+        "version": "1.3.1",
+        "date": "2026-04-01"
+      },
+      {
+        "package": "mkdocs-shadcn",
+        "version": "0.10.3",
+        "date": "2026-04-01"
+      },
+      {
+        "package": "mkdocs-typer2",
+        "version": "0.2.1",
+        "date": "2026-04-02"
+      },
+      {
+        "package": "mkdocs-kroki-plugin",
+        "version": "1.4.0",
+        "date": "2026-04-03"
+      },
+      {
+        "package": "mkdocs-kroki-plugin",
+        "version": "1.5.0",
+        "date": "2026-04-04"
+      },
+      {
+        "package": "mkdocs-kroki-plugin",
+        "version": "1.5.1",
+        "date": "2026-04-04"
+      },
+      {
+        "package": "mkdocs-alias-plugin",
+        "version": "0.11.1",
+        "date": "2026-04-05"
+      },
+      {
+        "package": "mkdocs-note",
+        "version": "3.1.2",
+        "date": "2026-04-08"
+      },
+      {
+        "package": "mkdocs-d2-plugin",
+        "version": "1.7.0",
+        "date": "2026-04-09"
+      },
+      {
+        "package": "mkdocs-rss-plugin",
+        "version": "1.18.0",
+        "date": "2026-04-09"
+      },
+      {
+        "package": "mkdocs-rss-plugin",
+        "version": "1.18.1",
+        "date": "2026-04-10"
+      },
+      {
+        "package": "mkdocs-shadcn",
+        "version": "0.10.4",
+        "date": "2026-04-12"
+      },
+      {
+        "package": "mkdocs-jupyter",
+        "version": "0.26.2",
+        "date": "2026-04-13"
+      },
+      {
+        "package": "mkdocs-kroki-plugin",
+        "version": "1.6.0",
+        "date": "2026-04-13"
+      },
+      {
+        "package": "mike",
+        "version": "2.2.0",
+        "date": "2026-04-14"
+      },
+      {
+        "package": "mkdocs-techdocs-core",
+        "version": "1.6.2",
+        "date": "2026-04-15"
+      },
+      {
+        "package": "mkdocstrings",
+        "version": "1.0.4",
+        "date": "2026-04-15"
+      },
+      {
+        "package": "mkdocs-section-index",
+        "version": "0.3.12",
+        "date": "2026-04-16"
+      },
+      {
+        "package": "mkdocs-document-dates",
+        "version": "3.7.4",
+        "date": "2026-04-17"
+      },
+      {
+        "package": "mkdocs-jupyter",
+        "version": "0.26.3",
+        "date": "2026-04-17"
+      },
+      {
+        "package": "mkdocs-rss-plugin",
+        "version": "1.19.0",
+        "date": "2026-04-17"
+      },
+      {
+        "package": "mkdocs-same-dir",
+        "version": "0.1.5",
+        "date": "2026-04-17"
+      },
+      {
+        "package": "plantuml-markdown",
+        "version": "3.11.2",
+        "date": "2026-04-18"
+      }
+    ],
+    "5": [],
+    "6": [],
+    "7": [],
+    "8": [],
+    "9": [],
+    "10": [],
+    "11": [],
+    "12": []
+  },
+  "errors": []
+}

@@ -1,0 +1,112 @@
+.aces-lab-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+  gap: 0.9rem;
+  margin: 1.2rem 0;
+}
+
+.aces-lab-card,
+.aces-source-memory,
+.aces-pattern-card,
+.aces-proof-step,
+.aces-command-row {
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: 8px;
+  background: var(--md-default-bg-color);
+  padding: 0.95rem;
+}
+
+.aces-lab-card > :first-child,
+.aces-pattern-card > :first-child,
+.aces-proof-step > :first-child,
+.aces-command-row > :first-child {
+  margin-top: 0;
+}
+
+.aces-lab-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  margin: 0.7rem 0;
+}
+
+.aces-lab-badge {
+  display: inline-flex;
+  align-items: center;
+  min-height: 1.45rem;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: 8px;
+  padding: 0.08rem 0.45rem;
+  color: var(--md-default-fg-color);
+  background: var(--md-code-bg-color);
+  font-size: 0.72rem;
+  font-weight: 700;
+}
+
+.aces-source-memory {
+  border-left: 0.22rem solid var(--md-accent-fg-color);
+}
+
+.aces-source-memory dl {
+  display: grid;
+  grid-template-columns: minmax(7rem, 0.35fr) 1fr;
+  gap: 0.35rem 0.8rem;
+  margin-bottom: 0;
+}
+
+.aces-source-memory dt {
+  color: var(--md-default-fg-color--light);
+  font-weight: 700;
+}
+
+.aces-source-memory dd {
+  margin: 0;
+}
+
+.aces-proof-ladder {
+  display: grid;
+  gap: 0.8rem;
+  counter-reset: proof-step;
+  margin: 1.2rem 0;
+}
+
+.aces-proof-step {
+  position: relative;
+  padding-left: 3.1rem;
+}
+
+.aces-proof-step::before {
+  counter-increment: proof-step;
+  content: counter(proof-step);
+  position: absolute;
+  left: 0.95rem;
+  top: 1rem;
+  display: grid;
+  place-items: center;
+  width: 1.55rem;
+  height: 1.55rem;
+  border-radius: 8px;
+  color: var(--md-primary-bg-color);
+  background: var(--md-primary-fg-color);
+  font-weight: 700;
+}
+
+.aces-pattern-card {
+  min-height: 11rem;
+}
+
+.aces-command-table td:first-child {
+  white-space: nowrap;
+  font-weight: 700;
+}
+
+@media screen and (max-width: 44.9375em) {
+  .aces-source-memory dl {
+    grid-template-columns: 1fr;
+  }
+
+  .aces-proof-step {
+    padding-left: 0.95rem;
+    padding-top: 3rem;
+  }
+}

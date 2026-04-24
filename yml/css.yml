@@ -1,0 +1,66 @@
+## Note: in order to use other css yml files, this file must be used first
+## Focus: This file should only includes the least possible of plugins that
+##            other css must depend on
+##            important css that should be started first
+## End of note 
+## </>
+extra_css:
+## plugin styles
+  - assets/styles/neoteroi.css
+  - assets/styles/heart-beat.css
+  - assets/styles/progress-bar.css
+  - assets/styles/direction-aware.css
+  - assets/styles/tippy.css
+## aces styles
+  - assets/styles/aces.css
+  - assets/styles/aces-toc.css
+  - assets/styles/aces-fonts.css
+  - assets/styles/aces-iconify.css
+  - assets/styles/aces-parallax.css
+  - assets/styles/aces-focusify.css
+  - assets/styles/aces-sliderify.css
+  - assets/styles/aces-scrollbar.css
+  - assets/styles/aces-permalink.css
+  - assets/styles/aces-cursorify.css
+  - assets/styles/aces-comparify.css
+  - assets/styles/aces-containify.css
+  - assets/styles/aces-markmapify.css
+  - assets/styles/aces-footer-bubble.css
+  - assets/styles/aces-palettify.css
+  - assets/styles/aces-lab.css
+## css admonitions
+  - assets/admonitions/tyrpese.css
+  - assets/admonitions/checkpoint.css
+  - assets/admonitions/complexity-time.css
+  - assets/admonitions/complexity-space.css
+  - assets/admonitions/code.css
+  - assets/admonitions/database.css
+  - assets/admonitions/filecpp.css
+  - assets/admonitions/filepy.css
+  - assets/admonitions/idea.css
+  - assets/admonitions/identify.css
+  - assets/admonitions/init.css
+  - assets/admonitions/iterative.css
+  - assets/admonitions/overkill.css
+  - assets/admonitions/overlord.css
+  - assets/admonitions/overmind.css
+  - assets/admonitions/override.css
+  - assets/admonitions/plugin.css
+  - assets/admonitions/recursive.css
+  - assets/admonitions/redirect.css
+  - assets/admonitions/redirects.css
+  - assets/admonitions/result.css
+  - assets/admonitions/search.css
+  - assets/admonitions/spinarch.css
+  - assets/admonitions/spinarrow.css
+  - assets/admonitions/spinbubble.css
+  - assets/admonitions/spinspiral.css
+  - assets/admonitions/stdbug.css
+  - assets/admonitions/stderr.css
+  - assets/admonitions/stdinp.css
+  - assets/admonitions/stdlog.css
+  - assets/admonitions/stdout.css
+  - assets/admonitions/stdval.css
+  - assets/admonitions/upload.css
+  - assets/admonitions/user.css
+  - assets/admonitions/users.css

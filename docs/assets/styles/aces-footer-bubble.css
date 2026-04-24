@@ -1,0 +1,58 @@
+:root {
+    --bubble-color: rgba(27, 127, 227, 0.027);
+    --bubble-size: 272px;
+    --animation-duration: 2.7s;
+}
+
+@keyframes wave {
+    0%, 100% {
+        transform: translate(-50%, 0%);
+    }
+
+    25% {
+        transform: translate(-50%, -10%);
+    }
+
+    50% {
+        transform: translate(-50%, -20%);
+    }
+
+    75% {
+        transform: translate(-50%, -10%);
+    }
+}
+
+.footer-bubble {
+    height: 100%;
+    width: 100%;
+    position: fixed;
+    bottom: 0px;
+    overflow: hidden;
+    pointer-events: none;
+}
+
+.bubble {
+    height: var(--bubble-size);
+    width: var(--bubble-size);
+    background-color: var(--bubble-color);
+    border-radius: 72%;
+    position: absolute;
+    left: 50%;
+    top: 100%;
+    z-index: -10;
+    animation: wave var(--animation-duration) ease-in-out infinite;
+}
+
+@media(prefers-reduced-motion) {
+    .bubble {
+        animation: none;
+        display: none;
+    }
+}
+
+@media(max-width: 768px) {
+    .bubble {
+        height: var(--bubble-size) / 2;
+        width: var(--bubble-size) / 2;
+    }
+}

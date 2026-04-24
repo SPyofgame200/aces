@@ -1,0 +1,35 @@
+## Note: in order to use other js yml files, this file must be used first
+## Focus: This file should only includes
+##            the javascript full code (file.js)
+##            the dependencies of js as minified version (file.min.js)
+##            the package needed to be installed
+## End of note 
+## </>
+extra_javascript:
+## dependencies
+  - https://unpkg.com/tablesort@5.3.0/dist/tablesort.min.js
+  - https://unpkg.com/d3@6.7.0/dist/d3.min.js
+  - assets/javascripts/jquery.min.js
+  - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
+  - https://cdn.jsdelivr.net/npm/vega@5
+  - https://cdn.jsdelivr.net/npm/vega-lite@5
+  - https://cdn.jsdelivr.net/npm/vega-embed@6
+  - assets/javascripts/tippy.min.js
+  - assets/javascripts/scrollbar.js
+  - assets/javascripts/progress-bar.js
+## aces functionalities
+  - assets/javascripts/aces.js
+  - assets/javascripts/aces-toc.js
+  - assets/javascripts/aces-iconify.js
+  - assets/javascripts/aces-mermaid.js
+  - assets/javascripts/aces-parallax.js
+  - assets/javascripts/aces-focusify.js
+  - assets/javascripts/aces-cursorify.js
+  - assets/javascripts/aces-sliderify.js
+  - assets/javascripts/aces-comparify.js
+  - assets/javascripts/aces-markmapify.js
+  - assets/javascripts/aces-containify.js
+  - assets/javascripts/aces-table-sorter.js
+  - assets/javascripts/aces-footer-bubble.js
+  - assets/javascripts/aces-palettify.js
+  - assets/javascripts/aces-draggable-code-block.js

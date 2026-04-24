@@ -1,0 +1,7 @@
+﻿{% if page.meta and "mark_as_read" in page.meta %}
+    <link rel="stylesheet" href="{{ 'css/mark-as-read-button.css' | url }}">
+    <button class="mark-as-read-button" onclick="markAsReadButtonOnClick()"></button>
+    <script src="{{ 'js/mark-as-read-button.js' | url }}"></script>
+    <span id="mark-as-read-read-icon" class="mark-as-read-icon" title="Đã đọc"></span>
+    <span id="mark-as-read-updated-icon" class="mark-as-read-icon" title="Updated"></span>
+{% endif %}

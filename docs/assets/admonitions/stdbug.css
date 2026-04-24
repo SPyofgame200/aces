@@ -1,0 +1,37 @@
+:root {
+    --md-admonition-icon--stdbug: url('data:image/svg+xml,%3Csvg xmlns="http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg" width="24" height="24" viewBox="0 0 24 24"%3E%3Cpath fill="currentColor" d="M17 18c.56 0 1 .44 1 1s-.44 1-1 1s-1-.44-1-1s.44-1 1-1m0-3c-2.73 0-5.06 1.66-6 4c.94 2.34 3.27 4 6 4s5.06-1.66 6-4c-.94-2.34-3.27-4-6-4m0 6.5a2.5 2.5 0 0 1-2.5-2.5a2.5 2.5 0 0 1 2.5-2.5a2.5 2.5 0 0 1 2.5 2.5a2.5 2.5 0 0 1-2.5 2.5m-7.86-1.75L8.85 19l.29-.74C10.43 15.06 13.5 13 17 13c1.05 0 2.06.21 3 .56V8l-6-6H6c-1.11 0-2 .89-2 2v16a2 2 0 0 0 2 2h4.5c-.55-.66-1-1.42-1.36-2.25M13 3.5L18.5 9H13V3.5Z"%2F%3E%3C%2Fsvg%3E')
+}
+.md-typeset .admonition.stdbug,
+.md-typeset details.stdbug {
+  border-color: rgb(139, 139, 139);
+  background-color: rgba(139, 139, 139, 0.007);
+}
+.md-typeset .stdbug > .admonition-title,
+.md-typeset .stdbug > summary {
+  background-color: rgba(139, 139, 139, 0.127);
+}
+.md-typeset .stdbug > .admonition-title::before,
+.md-typeset .stdbug > summary::before {
+  background-color: rgb(139, 139, 139);
+  -webkit-mask-image: var(--md-admonition-icon--stdbug);
+          mask-image: var(--md-admonition-icon--stdbug);
+}
+
+:root {
+    --md-admonition-icon--debugger: url('data:image/svg+xml,%3Csvg xmlns="http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg" width="24" height="24" viewBox="0 0 24 24"%3E%3Cpath fill="currentColor" d="M17 18c.56 0 1 .44 1 1s-.44 1-1 1s-1-.44-1-1s.44-1 1-1m0-3c-2.73 0-5.06 1.66-6 4c.94 2.34 3.27 4 6 4s5.06-1.66 6-4c-.94-2.34-3.27-4-6-4m0 6.5a2.5 2.5 0 0 1-2.5-2.5a2.5 2.5 0 0 1 2.5-2.5a2.5 2.5 0 0 1 2.5 2.5a2.5 2.5 0 0 1-2.5 2.5m-7.86-1.75L8.85 19l.29-.74C10.43 15.06 13.5 13 17 13c1.05 0 2.06.21 3 .56V8l-6-6H6c-1.11 0-2 .89-2 2v16a2 2 0 0 0 2 2h4.5c-.55-.66-1-1.42-1.36-2.25M13 3.5L18.5 9H13V3.5Z"%2F%3E%3C%2Fsvg%3E')
+}
+.md-typeset .admonition.debugger,
+.md-typeset details.debugger {
+  border-color: rgb(139, 139, 139);
+  background-color: rgba(139, 139, 139, 0.007);
+}
+.md-typeset .debugger > .admonition-title,
+.md-typeset .debugger > summary {
+  background-color: rgba(139, 139, 139, 0.127);
+}
+.md-typeset .debugger > .admonition-title::before,
+.md-typeset .debugger > summary::before {
+  background-color: rgb(139, 139, 139);
+  -webkit-mask-image: var(--md-admonition-icon--debugger);
+          mask-image: var(--md-admonition-icon--debugger);
+}

@@ -1,0 +1,50 @@
+stages:
+  - build
+  - deploy
+
+variables:
+  PIP_CACHE_DIR: "$CI_PROJECT_DIR/.cache/pip"
+  PYTHONUNBUFFERED: "1"
+  PYTHONUTF8: "1"
+  WRANGLER_SEND_METRICS: "false"
+
+cache:
+  key: "$CI_COMMIT_REF_SLUG"
+  paths:
+    - .cache/pip/
+
+build_site:
+  stage: build
+  image: python:3.12-bookworm
+  script:
+    - python -m pip install --upgrade pip setuptools wheel
+    - python -m pip install -r requirements.txt
+    - python run.py -check
+  artifacts:
+    expire_in: 7 days
+    paths:
+      - site/
+      - docs/_headers
+      - docs/_redirects
+      - mkdocs.yml
+      - wrangler.toml
+  rules:
+    - if: "$CI_PIPELINE_SOURCE == \"merge_request_event\""
+    - if: "$CI_COMMIT_BRANCH"
+
+deploy_old_cp4cpp:
+  stage: deploy
+  image: node:22-bookworm
+  needs:
+    - job: build_site
+      artifacts: true
+  script:
+    - test -n "$CLOUDFLARE_API_TOKEN"
+    - test -n "$CLOUDFLARE_ACCOUNT_ID"
+    - npx --yes wrangler@4 pages project create old-cp4cpp-com --production-branch="$CI_DEFAULT_BRANCH" || true
+    - npx --yes wrangler@4 pages deploy site --project-name=old-cp4cpp-com --branch="$CI_COMMIT_REF_NAME"
+  environment:
+    name: production
+    url: https://old-cp4cpp-com.pages.dev/
+  rules:
+    - if: "$CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH"

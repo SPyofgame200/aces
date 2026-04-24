@@ -1,0 +1,96 @@
+﻿## Note: it requires required_plugins to work, and have 2 spaces indent
+## Focus: This file only includes the plugins that 
+##            execute commands
+## End of note 
+## </>
+# ----------------------------------------------------------------
+# https://github.com/mondeja/mkdocs-include-markdown-plugin
+# -> pip install mkdocs-include-markdown-plugin
+#
+# The "mkdocs-include-markdown-plugin" is a plugin for Mkdocs that enables
+#     the inclusion of Markdown files within other Markdown files. 
+# It allows for customization of behavior such as 
+#     indentation, comments, encoding, and URL rewriting. 
+# You can include content using delimiters and specify exclusion patterns. 
+# Additionally, it supports various configuration options and acknowledgments.
+  - include-markdown:
+      opening_tag: "{{{!"
+      closing_tag: "!}}}"
+#     encoding: ascii
+      dedent: false
+      comments: false
+      heading_offset: 0
+      trailing_newlines: false
+      rewrite_relative_urls: true
+      preserve_includer_indent: true
+# ----------------------------------------------------------------
+# https://github.com/fralau/mkdocs-macros-plugin
+# -> pip install "mkdocs-macros-plugin[test]"
+#
+# mkdocs-macros-plugin is a general-purpose plugin for MkDocs
+#     that uses variables and macros (functions) to automate tasks, 
+#     and produce richer and more beautiful pages.
+# A plugin/mini-framework for unleashing the power of Mkdocs static website generator, 
+#     with the use of variables and macros.
+# To enhance mkdocs with the macro and automation capabilities available to a wiki engine.
+  - macros:
+      on_error_fail: !ENV [MACRO_ERROR_FAIL, false]
+      on_undefined: strict
+      j2_block_start_string: '{{{%'
+      j2_block_end_string: '%}}}'
+      j2_variable_start_string: '{{{@'
+      j2_variable_end_string: '}}}@'
+      j2_comment_start_string: '{{{#'
+      j2_comment_end_string: '#}}}'
+      # include_dir: aces_module
+      # module_name: test
+      # include_yaml:
+      #   - data/foo.yaml
+      #   - data/bar.yaml
+      #   - key: data/baz.yaml
+# ----------------------------------------------------------------
+# https://github.com/berk-karaal/mkdocs-material-mark-as-read
+# -> pip install mkdocs-material-mark-as-read
+#
+  - mark-as-read:
+      read_icon: simple-ticktick
+      updated_icon: fontawesome-solid-circle-exclamation
+      include:
+        - /wiki/.*
+      exclude:
+        - /
+        - /blog/.*
+      texts:
+        mark_as_read: Đánh dấu đã đọc
+        mark_as_unread: Đánh dấu chưa đọc
+        read_tooltip: Đã đọc
+        updated_tooltip: Đã cập nhật
+# ----------------------------------------------------------------
+# https://github.com/pawamoy/markdown-exec
+# -> pip install markdown-exec[ansi]
+#
+# Utilities to execute code blocks in Markdown files.
+# For example, you write a Python code block that computes some HTML, 
+#     and this HTML is injected in place of the code block.
+  - markdown-exec
+# ----------------------------------------------------------------
+# https://github.com/byrnereese/mkdocs-minify-plugin
+# -> pip install mkdocs-minify-plugin
+#
+# An MkDocs plugin to minify HTML, JS or CSS files prior to being written to disk.
+# HTML minification is done using htmlmin2.
+# JS minification is done using jsmin.
+# CSS minification is done using csscompressor.
+  - minify:
+      minify_html: true
+      minify_js: true
+      minify_css: true
+      htmlmin_opts:
+          remove_comments: true
+      cache_safe: true
+      js_files:
+          # - my/javascript/dir/file1.js
+          # - my/javascript/dir/file2.js
+      css_files:
+          # - my/css/dir/file1.css
+          # - my/css/dir/file2.css

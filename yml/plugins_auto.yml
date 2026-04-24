@@ -1,0 +1,70 @@
+## Note: it requires required_plugins to work, and have 2 spaces indent
+## Focus: This file only includes the plugins that 
+##            related to automatic processes, such as:
+##                convert a pattern text to be a hyperlink
+##                automatically detect an updated path
+## End of note 
+## </>
+# ----------------------------------------------------------------
+# https://github.com/theskumar/autolink-references-mkdocs-plugin
+# -> pip install autolink-references-mkdocs-plugin
+#
+# This mkdocs plugin look in each MkDocs article 
+#     for the presence of a reference to tickets 
+#     from issues trackers like Jira, Linear, etc 
+#     and convert them to links that point to respective platforms:
+# For example:
+#   with
+#     ```
+#     - reference_prefix: AF-
+#       target_url: https://linear.com/AF-<num>
+#     ```
+#   then
+#      ```
+#      Changelog:
+#      - AF-100: add new feature.
+#      ```
+#   will be processed into
+#      ```
+#      Changelog:
+#      - [AF-100](https://linear.com/AF-100): add new feature.
+#      ```
+  - autolink_references:
+      autolinks:
+        - reference_prefix: ACES-<num>
+          target_url: https://old.cp4cpp.com/<num>
+# ----------------------------------------------------------------
+# https://github.com/mkdocstrings/autorefs 
+# -> python3 -m pip install mkdocs-autorefs
+#
+# But with this plugin, you can link to a heading from any other page on the site 
+#     without needing to know the path of either of the pages, 
+#     just the heading title itself.
+# Let's create another Markdown page to try this, subdir/doc2.md:
+#    ```
+#    We can [link to that heading][hello-world] from another page too.
+#    This works the same as [a normal link to that heading](../doc1.md#hello-world).
+#    ```
+# Linking to a heading without needing to know the destination page can be useful 
+#     if specifying that path is cumbersome, e.g. 
+#         when the pages have deeply nested paths, 
+#         are far apart, 
+#         or are moved around frequently. 
+# And the issue is somewhat exacerbated 
+#     by the fact that MkDocs supports only relative links between pages.
+  - autorefs
+# ----------------------------------------------------------------
+# https://github.com/manuzhang/mkdocs-htmlproofer-plugin
+# -> pip install mkdocs-htmlproofer-plugin
+#
+# A MkDocs plugin that validates URLs, including anchors, in rendered html files.
+  # - htmlproofer:
+  #     enabled: !ENV [ENABLED_HTMLPROOFER, True]
+  #     raise_error: True
+  #     raise_error_after_finish: True
+  #     raise_error_excludes:
+  #       504: ['https://www.mkdocs.org/']
+  #       404: ['https://github.com/manuzhang/mkdocs-htmlproofer-plugin']
+  #       400: ['*']
+  #     validate_external_urls: False
+  #     validate_rendered_template: True

@@ -1,0 +1,5 @@
+# API & Hooks
+hooks:
+  - docs/assets/.hooks/short_link.py
+  - docs/assets/.hooks/GDPR_compliant_fonts.py
+  - docs/assets/.hooks/pymdown_githubish.py

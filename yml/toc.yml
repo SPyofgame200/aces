@@ -1,0 +1,55 @@
+# Table of content
+nav:
+  - Home:
+    - About us: 'about/index.md'
+    - Tags: tags.md
+#   - '<code>ACES Source.zip</code>': '../home/download/ACES.zip'
+
+  - Blog:
+    - blogs/index.md
+    # - Posts:
+      # - 'test': 'blogs/posts/hello-world.md'
+
+  - Tyrpese:
+    - 'Tyrpese': tyrpese/index.md
+
+  - Wiki:
+    - 'About': wiki/index.md
+    - Special:
+      - 'About': wiki/special/index.md
+      - 'Common Mistake': wiki/special/common_mistakes/common_mistakes.md
+    - Dynamic Programming:
+      - 'About': wiki/dp/index.md
+      - 'DP Bitmask': wiki/dp/dp_bitmask/dp_bitmask.md
+      - 'DP SOS': wiki/dp/dp_sos/dp_sos.md
+    - Feature Lab:
+      - 'Feature Lab': wiki/lab/index.md
+      - 'Source Memory': wiki/lab/source-memory.md
+      - 'Problem Pattern Cards': wiki/lab/problem-pattern-cards.md
+      - 'Proof Ladder': wiki/lab/proof-ladder.md
+      - 'Command Cockpit': wiki/lab/command-cockpit.md
+    - Testing Prototype:
+      - 'About': wiki/testing/index.md
+      - 'Empty': wiki/testing/empty.md
+      - 'SPy Test': wiki/testing/spy.md
+      - 'SPyofgame Test': wiki/testing/spyofgame.md
+      - 'Ref Test': wiki/testing/refs.md
+      - 'References': wiki/testing/references.md
+      - 'Backup Test': wiki/testing/backup.md
+      - 'Direction Awareness': wiki/testing/direction-awareness.md
+      - 'Comparify': wiki/testing/comparify.md
+      - 'Sliderify': wiki/testing/sliderify.md
+      - 'Mermaid': wiki/testing/mermaid.md
+      - 'Neoteroi': wiki/testing/neoteroi.md
+      - 'Big Long Test': wiki/testing/big-long-text.md
+      - 'Admonition': assets/admonitions/aces-admon.md
+    - Test Navigation:
+      - 'Nav 1': 'https://google.com/'
+      - 'Nav 2': 'https://google.com/'
+      - 'Nav 3': 'https://google.com/'
+      - 'Nav 4': 'https://google.com/'
+      - Test Nav:
+        - 'Nav 1x': 'https://google.com/'
+        - 'Nav 2x': 'https://google.com/'
+        - 'Nav 3x': 'https://google.com/'
+        - 'Nav 4': 'https://google.com/'

@@ -1,0 +1,1388 @@
+# Site Info
+site_name: All-encompassing Competitive Editorial Slayer
+site_author: Vo Hoang Anh [SPyofgame]
+site_description: > 
+  The goal of this project is to provide the knowledge base for various of algorithms and data structures; 
+  especially popular, well-known or classical in field of competitive programming and algorithmic training.
+  We will also gradually add more contests, problems and lessons of various topics for practicing and training.
+  Our content contains articiles with depth and details, interactive illustration, comprehensible illustration.
+site_url: https://old.cp4cpp.com/
+
+# Repo Info
+repo_name: ACES
+repo_url: https://gitlab.com/spectiar2k/es.ac.vn/
+edit_uri: main/
+# Copy Right
+copyright: |-
+  Text is available under the <a href="https://creativecommons.org/licenses/by-sa/4.0/" title="https://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution Share Alike 4.0 International</a> License 🧾 <br>
+  Copyright &copy; 2020 - 2023 by Vo Hoang Anh <a href="https://www.facebook.com/SPectiar2k/" title="@SPyofgame#2702">[SPyofgame]</a> - <a href="https://discord.gg/mnfrH2Yr7c" title="All-encompassing Competitive Editorial Slayer"> ACES Organization</a> <br>
+  <a href="#__consent">🍪 Change cookie settings</a>
+# General Setting
+theme:
+  name: material
+  custom_dir: .overrides
+  static_templates: 
+    - 404.html
+  font:
+    text: Roboto
+    code: Roboto Mono
+  homepage: https://discord.gg/mnfrH2Yr7c
+  features:
+    # - navigation.instant # Something are incompatible with this
+    - navigation.tabs
+    # - navigation.tabs.sticky
+    - navigation.sections
+    - navigation.expand
+    - navigation.path
+    - navigation.prune 
+    - navigation.indexes
+    - navigation.tracking
+    - navigation.tooltips
+    - navigation.footer
+    - navigation.top
+    - toc.follow
+    # - toc.integrate
+    - search.highlight
+    - search.suggest
+    - search.share
+    - header.tooltips
+    # - header.autohide
+    - announce.dismiss
+    - content.tabs.link
+    - content.tooltips
+    - content.code.copy
+    - content.code.select
+    - content.code.annotate
+    # - content.action.edit # STRICTLY BECAREFUL: THIS ALLOW USERS TO EDIT YOUR PAGE OR FOLK IT
+    # - content.action.view # STRICTLY BECAREFUL: THIS ALLOW USERS TO VIEW YOUR PAGE's SOURCE
+  favicon: assets/trademark/aces_favicon.png
+  logo: assets/trademark/aces_logo.png
+  icon:
+    edit: material/pencil 
+    view: material/eye
+    repo: fontawesome/brands/git-alt
+    alternate: octicons/globe-24
+    admonition:
+      link: octicons/link-16
+      note: octicons/tag-16
+      abstract: octicons/checklist-16
+      info: octicons/info-16
+      tip: octicons/squirrel-16
+      success: octicons/check-16
+      question: octicons/question-16
+      warning: octicons/alert-16
+      failure: octicons/x-circle-16
+      danger: octicons/zap-16
+      bug: octicons/bug-16
+      example: fontawesome/solid/list
+      quote: octicons/quote-16
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: light
+      primary: grey
+      accent: deep orange
+      toggle:
+        icon: octicons/sun-16
+    #   name: '<center>Simple<br>Twilight<br>Theme</center>'
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: black
+      accent: deep purple
+      toggle:
+        icon: material/weather-night
+    #   name: '<center>Cat<br>Night<br>Theme</center>'
+    - media: "(prefers-color-scheme: aces)"
+      scheme: aces
+      primary: blue
+      accent: deep orange
+      toggle:
+        icon: material/gradient-horizontal
+        name: '<center>Gradient<br>Glass<br>Theme</center>'
+    - media: "(prefers-color-scheme: acesnight)"
+      scheme: acesnight
+      primary: green
+      accent: deep purple
+      toggle:
+        icon: material/eye-off-outline
+    #   name: '<center>Outer<br>Space<br>Theme</center>'
+    # - media: "(prefers-color-scheme: cyberpunk)"
+    #   scheme: cyberpunk
+    #   primary: black
+    #   accent: deep purple
+    #   toggle:
+    #     icon: material/application-parentheses-outline
+    #     name: '<center>Cyberpunk<br>Theme</center>'
+extra:
+  annotate:
+    json: [.s2]
+  generator: false
+  social:
+    - icon: fontawesome/brands/discord
+      link: https://discord.gg/mnfrH2Yr7c
+      name: Editorial Slayer - Official Discord
+    - icon: fontawesome/brands/facebook
+      link: https://www.facebook.com/SPectiar2k
+      name: SPyofgame - Official Facebook
+    - icon: fontawesome/brands/dev
+      link: https://www.facebook.com/nghia.tran.1903
+      name: emladevops - Official Facebook
+  consent:
+    title: Cookie consent
+    description: >- 
+      Our site enables script (<a href="https://www.youtube.com/watch?v=I01XMRo2ESg&ab_channel=DigitalPower" title="Youtube: What is a cookie?">cookies</a>)
+      that is able to read, store and write information on your browser  and in your device to recognize
+      your repeated visits and preferences, as well as to measure the effectiveness of our documentation and
+      whether users find what they're searching for. The information processed by this script includes data
+      relating to you which may include personal identifiers (IP address, session details, browsing activity). <br> 
+      
+      We use this information for various purposes: deliver content, maintain security, enable user
+      choice, improve our sites, and mainly for education purposes. We strive to enhance your experience
+      on our site, <b>by giving your consent, you're supporting a better website for everyone</b>. <br>
+      
+      We respect your choice regarding the use of cookies and provide you with the option to reject 
+      them at any time through a dedicated button, without any obligation to use them. However, please
+      note that some interactive features of our website may not work as intended without cookies.
+    cookies:
+      analytics:
+        name: Google Analytics
+        checked: false
+      custom: ACES
+    actions:
+      - accept
+      - reject
+      - manage 
+  alternate:
+    - name: English
+      link: /en/ 
+      lang: en
+    - name: Vietnamese
+      link: /
+  analytics:
+    provider: google
+    property: !ENV G-NB3CCF29M5
+    feedback:
+      title: Was this page helpful?
+      ratings:
+        - icon: material/heart
+          name: This page was helpful
+          data: 1
+          note: >-
+            Thanks for your feedback!
+        - icon: material/heart-broken
+          name: This page could be improved
+          data: 0
+          note: >- 
+            Thanks for your feedback! Help us improve this page by using our
+            <a href="..." target="_blank" rel="noopener">feedback form</a>.
+plugins:
+# ----------------------------------------------------------------
+# https://squidfunk.github.io/mkdocs-material/setup/setting-up-site-search
+# -> pip install mkdocs-material
+#
+# Material for MkDocs provides an excellent client-side search implementation,
+#   omitting the need for the integration of third-party services, 
+#   which might not be compliant with privacy regulations. 
+# Moreover, search even works offline, allowing users to download your documentation.
+  - search:
+      separator: '[\s\-,:!=\[\]()"/]+|(?!\b)(?=[A-Z][a-z])|\.(?!\d)|&[lg]t;'
+# ----------------------------------------------------------------
+# https://timvink.github.io/mkdocs-table-reader-plugin/
+# -> pip install mkdocs-table-reader-plugin
+#
+# MkDocs plugin that enables a markdown tag like `{{ read_csv('table.csv') }}`
+#    to directly insert various table formats into a page.
+# Disabled by default because it requires pandas (native dependency on MSYS Python).
+# Enable only after pandas and this plugin are available in the current interpreter.
+#  - table-reader
+# ----------------------------------------------------------------
+# https://mkdocstrings.github.io/
+# -> pip install mkdocstrings
+
+# mkdocstrings is a Python library that helps you automatically generate documentation
+#   for your project using MkDocs, a static site generator for writing documentation. 
+# It can work with various programming languages as long as there's a handler for it. 
+# Some of its features include 
+#   theme support,
+#   automatic cross-referencing, 
+#   inline documentation injection, 
+#   global and local yml configuration,
+#   reasonable defaults for easy setup.
+  - mkdocstrings:
+      enabled: !ENV [ENABLE_MKDOCSTRINGS, true]
+  #    custom_templates: templates
+      default_handler: python
+      handlers:
+        python:
+          paths: [., src, py]
+          options:
+            show_source: false
+# ----------------------------------------------------------------
+# https://github.com/oprypin/mkdocs-gen-files
+# -> pip install mkdocs-gen-files
+#
+# Plugin for MkDocs to programmatically generate documentation pages during the build
+  - gen-files:
+      scripts:
+        - docs/assets/generators/aces.py  # or any other name or path
+# ----------------------------------------------------------------
+# https://github.com/orzih/mkdocs-extra-sass-plugin
+# -> pip install mkdocs-extra-sass-plugin
+#
+# This plugin adds stylesheets to your mkdocs site from Sass/SCSS.
+# Disabled by default because libsass cannot be built in some environments (e.g. MSYS Python).
+# Enable only when mkdocs-extra-sass-plugin and libsass are available.
+#  - extra-sass
+# ----------------------------------------------------------------
+# https://squidfunk.github.io/mkdocs-material/setup/building-for-offline-usage/?h=offline#built-in-offline-plugin
+# -> mkdocs-material
+#
+# The built-in offline plugin makes sure that the site search
+#     works when you distribute the contents of your site directory as a download.
+  - offline:
+      enabled: !ENV [OFFLINE, false]
+# ----------------------------------------------------------------
+# https://squidfunk.github.io/mkdocs-material/plugins/optimize/#configuration
+# -> mkdocs-material
+#
+# Note: It aint worth optimizing right now, tradeoff time <-> quality
+  - optimize:
+      concurrency: 1
+      enabled: !ENV [CI, false]
+      cache: false
+      cache_dir: my/custom/dir
+      optimize: false
+      optimize_png: false
+      optimize_png_speed: 1
+      optimize_png_strip: false
+      optimize_jpg: false
+      optimize_jpg_quality: 75
+      optimize_jpg_progressive: false
+      # optimize_include:
+      #   - screenshots/*
+      # optimize_exclude:
+      #   - vendor/*
+      print_gain: false
+      print_gain_summary: false
+# ----------------------------------------------------------------
+# https://squidfunk.github.io/mkdocs-material/setup/ensuring-data-privacy/#built-in-privacy-plugin
+# -> mkdocs-material
+#
+# The built-in privacy plugin automatically identifies external assets as part of the build process
+#     and downloads all assets for very simple self-hosting. 
+  - privacy:
+      assets_fetch: true
+      assets_fetch_dir: assets/external
+      assets_include:
+        - unsplash.com/*
+      assets_exclude:
+        - cdn.jsdelivr.net/npm/mathjax@3/* 
+        - giscus.app/*
+      links_attr_map:
+        target: _blank
+      links_noopener: true
+# ----------------------------------------------------------------    
+# https://github.com/timvink/mkdocs-git-revision-date-localized-plugin
+# -> pip3 install mkdocs-git-revision-date-localized-plugin
+#
+# MkDocs plugin that enables displaying the date of the last git modification of a page. 
+# The plugin uses babel and timeago.js to provide different localized date formats. 
+  - git-revision-date-localized:
+      enable_creation_date: true
+      enabled: !ENV [CI, false]
+      type: date
+      fallback_to_build_date: true
+# ----------------------------------------------------------------    
+# https://github.com/ojacques/mkdocs-git-committers-plugin-2
+# -> pip install mkdocs-git-committers-plugin-2
+#
+# MkDocs plugin for displaying a list of committers associated with a file in mkdocs. 
+# The plugin uses GitHub or GitLab API to fetch the list of contributors for each page.
+# Note: Currently not public the source yet
+  # - git-committers: 
+  #     repository: aces
+  #     branch: main
+  #     enabled: !ENV [CI, false]
+# ----------------------------------------------------------------
+# https://github.com/timvink/mkdocs-git-authors-plugin
+# -> pip install mkdocs-git-authors-plugin
+#
+# Lightweight MkDocs plugin to display git authors of a markdown page:
+# The plugin only considers authors of the current lines in the page 
+#   ('surviving code' using git blame).
+# Note: Currently not public the source yet
+  # - git-authors
+# ----------------------------------------------------------------
+# https://github.com/theskumar/autolink-references-mkdocs-plugin
+# -> pip install autolink-references-mkdocs-plugin
+#
+# This mkdocs plugin look in each MkDocs article 
+#     for the presence of a reference to tickets 
+#     from issues trackers like Jira, Linear, etc 
+#     and convert them to links that point to respective platforms:
+# For example:
+#   with
+#     ```
+#     - reference_prefix: AF-
+#       target_url: https://linear.com/AF-<num>
+#     ```
+#   then
+#      ```
+#      Changelog:
+#      - AF-100: add new feature.
+#      ```
+#   will be processed into
+#      ```
+#      Changelog:
+#      - [AF-100](https://linear.com/AF-100): add new feature.
+#      ```
+  - autolink_references:
+      autolinks:
+        - reference_prefix: ACES-<num>
+          target_url: https://old.cp4cpp.com/<num>
+# ----------------------------------------------------------------
+# https://github.com/mkdocstrings/autorefs 
+# -> python3 -m pip install mkdocs-autorefs
+#
+# But with this plugin, you can link to a heading from any other page on the site 
+#     without needing to know the path of either of the pages, 
+#     just the heading title itself.
+# Let's create another Markdown page to try this, subdir/doc2.md:
+#    ```
+#    We can [link to that heading][hello-world] from another page too.
+#    This works the same as [a normal link to that heading](../doc1.md#hello-world).
+#    ```
+# Linking to a heading without needing to know the destination page can be useful 
+#     if specifying that path is cumbersome, e.g. 
+#         when the pages have deeply nested paths, 
+#         are far apart, 
+#         or are moved around frequently. 
+# And the issue is somewhat exacerbated 
+#     by the fact that MkDocs supports only relative links between pages.
+  - autorefs
+# ----------------------------------------------------------------
+# https://github.com/manuzhang/mkdocs-htmlproofer-plugin
+# -> pip install mkdocs-htmlproofer-plugin
+#
+# A MkDocs plugin that validates URLs, including anchors, in rendered html files.
+  # - htmlproofer:
+  #     enabled: !ENV [ENABLED_HTMLPROOFER, True]
+  #     raise_error: True
+  #     raise_error_after_finish: True
+  #     raise_error_excludes:
+  #       504: ['https://www.mkdocs.org/']
+  #       404: ['https://github.com/manuzhang/mkdocs-htmlproofer-plugin']
+  #       400: ['*']
+  #     validate_external_urls: False
+  #     validate_rendered_template: True
+# ----------------------------------------------------------------
+# https://github.com/shyamd/mkdocs-bibtex
+# -> conda install -c conda-forge pypandoc
+# -> pip install mkdocs-bibtex
+#
+  # - bibtex:
+  #     bib_file: "docs/wiki/refs.bib"
+# ----------------------------------------------------------------
+# https://squidfunk.github.io/mkdocs-material/setup/setting-up-a-blog
+# -> mkdocs-material
+# 
+# Material for MkDocs makes it very easy to build a blog, 
+#     either as a sidecar to your documentation or standalone. 
+# Focus on your content while the engine does all the heavy lifting, 
+#     automatically generating archive 
+#     and category indexes, post slugs, configurable pagination 
+#     and more.
+  - blog:
+      blog_dir: blogs
+      blog_toc: true
+      post_url_date_format: yyyy/MM/dd
+      post_url_format: "publish/{date}/{slug}"
+      post_slugify: !!python/object/apply:pymdownx.slugs.slugify
+        kwds:
+          case: lower
+      post_slugify_separator: "-"
+      post_excerpt: optional
+      post_excerpt_max_authors: 4
+      post_excerpt_max_categories: 7
+      post_readtime: false
+      post_readtime_words_per_minute: 272
+      archive: true
+      archive_name: Archives
+      archive_url_date_format: yyyy/MM/dd
+      archive_url_format: "archive/{date}"
+      archive_toc: true
+      categories: false
+      categories_name: Categories
+      categories_url_format: "category/{date}/{slug}"
+      categories_slugify: !!python/object/apply:pymdownx.slugs.slugify 
+        kwds:
+          case: lower
+      categories_slugify_separator: "-"
+      categories_allowed:
+        - General
+        - Search
+        - Performance
+      categories_toc: true
+      pagination: true
+      pagination_per_page: 10
+      pagination_url_format: "page/{page}"
+      pagination_format: "$link_first $link_previous ~2~ $link_next $link_last"
+      pagination_keep_content: true
+      authors: true
+      authors_file: blogs/.authors.yml
+      draft: true
+      draft_on_serve: true
+      draft_if_future_date: true
+# ----------------------------------------------------------------
+# https://github.com/unverbuggt/mkdocs-encryptcontent-plugin
+# -> pip install mkdocs-encryptcontent-plugin
+#
+# Note: Unneeded
+# This plugin allows you to have password protected articles and pages in MKdocs.
+# The content is encrypted with AES-256 in Python using PyCryptodome 
+#     and decrypted in the browser with Crypto-JS or Webcrypto.
+# It has been tested in Python Python 3.8+
+# Usecase
+#   I want to be able to protect the content of the page with a password.
+#   Define a password to protect each page independently or a global password to protect them all.
+#   If a global password exists, all articles and pages are protected with this password.
+#   If a password is defined in an article or a page, it is always used even if there is a global password.
+#   If a password is defined as an empty character string, content encryption is disabled.
+#   Additionally password levels can be defined in mkdocs.yml 
+#       or external yaml file with user/password credentials.
+  # - encryptcontent: {}
+  #     global_password: '<set-through-env>'
+  #     use_secret: 'ENCRYPTCONTENT_PASSWORD'
+  #     remember_password: True
+  #     default_expire_delay: 24   # <-- Default expire delay in hours (optional)
+  #     session_storage: False
+  #     title_prefix: '[Protected]'
+  #     summary: 'This content is protected with ACES encryption.'
+  #     placeholder: 'Provide password and press ENTER'
+  #     decryption_failure_message: 'Invalid password.'
+  #     encryption_info_message: 'Contact your administrator for access to this page.'
+  #     input_class: 'md-search__form md-search__input'
+  #     button_class: 'md-search__icon'
+  #     selfhost_download: false
+  #     selfhost: true
+  #     password_button: True
+  #     password_button_text: 'custom_text_button'
+  #     search_index: 'dynamically'
+  #     encrypted_something:
+  #       # <uniq name>: [<html tag>, <'class' or 'id'>]
+  #       mkdocs-encrypted-toc: [nav, class]
+  #       mkdocs-encrypted-footer: [div, id]
+  #       mkdocs-encrypted-footer-meta: [div, id]
+  #       md-footer__inner: [nav, class]
+  #       md-nav: [nav, class]
+  #     inject:
+  #       # <uniq name>: [<html tag>, <'class' or 'id'>]
+  #       md-content: [div, class]
+  #     # html_template_path: "/root/real/path/mkdocs_poc/my_html_template.html"
+  #     # js_template_path: "/root/real/path/mkdocs_poc/my_js_template.js"
+  #     # html_extra_vars:
+  #     #     my_extra: "extra value"
+  #     #     <key>: <value>
+  #     # js_extra_vars:
+  #     #     my_extra: "extra value"
+  #     #     <key>: <value>
+  #     # reload_scripts:
+  #     #     - 'js/example.js'
+  #     #     - '#autoexec'
+  #     translations:
+  #       en:
+  #       - title_prefix: '[Protected]'
+  #       - summary: 'This content is protected with ACES encryption.'
+  #       - placeholder: 'Provide password and press ENTER'
+  #       - password_button_text: 'Click to open !'
+  #       - decryption_failure_message: 'Invalid password.'
+  #       - encryption_info_message: 'Contact your administrator for access to this page.'
+# ----------------------------------------------------------------
+# https://github.com/timvink/mkdocs-enumerate-headings-plugin
+# -> pip3 install mkdocs-enumerate-headings-plugin
+#
+# MkDocs Plugin to enumerate the headings (h1-h6) across MkDocs pages.
+#  If you're looking to add heading numbers to your site to support exporting 
+#     to single-page standalone HTML or a PDF file, have a look at mkdocs-print-site-plugin instead!
+  # - enumerate-headings:
+  #     toc_depth: 3
+  #     strict: false
+  #     increment_across_pages: false
+  #     exclude:
+  #       - index.md
+  #       # - another_page.md
+  #     restart_increment_after:
+  #       - index.md
+  #     #   - second_section.md
+# ----------------------------------------------------------------
+# https://github.com/chrieke/mkdocs-exclude-search
+# -> pip install mkdocs-exclude-search
+#
+# A mkdocs plugin that excludes selected chapters from the docs search index.
+# If you only need to exclude a few pages or sections, mkdocs-material now introduced built-in search exclusion! 
+# The mkdocs-exclude-search plugin complements this with more configuration options 
+#     (wildcard exclusions, ignoring excluded subsections). 
+# It also provides search-exclusion functionality to regular mkdocs users.
+# Note: Might wanna use when there are enough content
+  - exclude-search:
+      exclude:
+        - wiki/testing/*
+        # - page.md
+        # - page.md#section
+        # - directory/*
+        # - /*/page.md
+        
+# ----------------------------------------------------------------
+# https://github.com/guts/mkdocs-rss-plugin/
+# -> pip install mkdocs-rss-plugin
+#
+# A plugin for MkDocs, the static site generator, which creates RSS 2.0 and JSON Feed 1.1 feeds
+#       using the creation and modification dates from git log and page metadata (YAML frontmatter).
+  # - rss:
+  #     match_path: blog/posts/.* 
+  #     abstract_chars_count: 160  # -1 for full content
+  #     abstract_delimiter: <!-- more -->
+  #     categories:
+  #       - categories
+  #       - tags 
+  #     comments_path: "#__comments"
+  #     date_from_meta:
+  #       as_creation: "date"
+  #       as_update: false
+  #       datetime_format: "%Y-%m-%d %H:%M"
+  #       default_timezone: Europe/Paris
+  #       default_time: "09:30"
+  #     enabled: true
+  #     feed_ttl: 1440
+  #     image: https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Feed-icon.svg/128px-Feed-icon.svg.png
+  #     length: 20
+  #     pretty_print: false
+  #     url_parameters:
+  #       utm_source: "documentation"
+  #       utm_medium: "RSS"
+  #       utm_campaign: "feed-syndication"
+  
+# ----------------------------------------------------------------
+# https://squidfunk.github.io/mkdocs-material/setup/setting-up-tags/
+# -> mkdocs-material
+#
+# Note: Enabled for wiki discovery and controlled concept metadata.
+#  - tags:
+#      enabled: !ENV [CI, false]
+#      tags_file: tags.md
+      # tags_extra_files:
+      #   compatibility.md:
+      #     - compat 
+      #   web.md:
+      #   - html
+      #   - js
+      #   - css
+      # tags_slugify: !!python/object/apply:pymdownx.slugs.slugify
+      #   kwds:
+      #     case: lower
+      # tags_slugify_separator: _
+      # tags_compare: !!python/name:material.plugins.tags.plugin.casefold
+      # tags_compare_reverse: true
+      #  tags_allowed:
+      #    - HTML5
+      #    - JavaScript
+      #    - CSS
+      # tags_slugify_format: "tag:{slug}"
+      # tags_hierarchy: true
+      # tags_hierarchy_separator: .
+      # tags_name_property: tags
+      # tags_name_variable: tags
+      # listings_map:
+      #   custom-id:
+      #     scope: true
+      #     exclude: Internal
+      # shadow_tags:
+      #   - Draft
+      #   - Internal
+      # Need to update to newer version
+      # listings_sort_by: !!python/name:material.plugins.tags.item_title
+      # listings_sort_reverse: true
+      # tags_sort_by: !!python/name:material.plugins.tags.tag_name_casefold
+      # tags_sort_reverse: true
+      # listings_directive: $tags
+      # listings_toc: true
+      # shadow: true
+      # shadow_on_serve: false
+      # shadow_tags_prefix: _
+      # shadow_tags_suffix: Internal
+      # export: true
+      # export_file: tags.json
+      # export_only: true
+  - tags:
+      tags_hierarchy: true
+      tags_hierarchy_separator: .
+      tags_allowed:
+        - DP
+        - Bitmask
+        - Tutorial
+        - Template
+        - UI.Lab
+        - Learning.Path
+        - Source.Memory
+        - Archive.Health
+        - Problem.Pattern
+        - Proof.Ladder
+        - Command.Cockpit
+      listings_toc: true
+# ----------------------------------------------------------------
+# https://squidfunk.github.io/mkdocs-material/plugins/typeset/
+# -> mkdocs-material
+#
+# The typeset plugin allows to preserve the enriched presentation of titles and headlines 
+#     within the navigation and table of contents. 
+# This means that code blocks, icons, emojis and any other inline formatting 
+#     can be rendered exactly as defined in the page's content.
+  - typeset
+# ----------------------------------------------------------------
+# https://github.com/mondeja/mkdocs-include-markdown-plugin
+# -> pip install mkdocs-include-markdown-plugin
+#
+# The "mkdocs-include-markdown-plugin" is a plugin for Mkdocs that enables
+#     the inclusion of Markdown files within other Markdown files. 
+# It allows for customization of behavior such as 
+#     indentation, comments, encoding, and URL rewriting. 
+# You can include content using delimiters and specify exclusion patterns. 
+# Additionally, it supports various configuration options and acknowledgments.
+  - include-markdown:
+      opening_tag: "{{{!"
+      closing_tag: "!}}}"
+#     encoding: ascii
+      dedent: false
+      comments: false
+      heading_offset: 0
+      trailing_newlines: false
+      rewrite_relative_urls: true
+      preserve_includer_indent: true
+# ----------------------------------------------------------------
+# https://github.com/fralau/mkdocs-macros-plugin
+# -> pip install "mkdocs-macros-plugin[test]"
+#
+# mkdocs-macros-plugin is a general-purpose plugin for MkDocs
+#     that uses variables and macros (functions) to automate tasks, 
+#     and produce richer and more beautiful pages.
+# A plugin/mini-framework for unleashing the power of Mkdocs static website generator, 
+#     with the use of variables and macros.
+# To enhance mkdocs with the macro and automation capabilities available to a wiki engine.
+  - macros:
+      on_error_fail: !ENV [MACRO_ERROR_FAIL, false]
+      on_undefined: strict
+      j2_block_start_string: '{{{%'
+      j2_block_end_string: '%}}}'
+      j2_variable_start_string: '{{{@'
+      j2_variable_end_string: '}}}@'
+      j2_comment_start_string: '{{{#'
+      j2_comment_end_string: '#}}}'
+      # include_dir: aces_module
+      # module_name: test
+      # include_yaml:
+      #   - data/foo.yaml
+      #   - data/bar.yaml
+      #   - key: data/baz.yaml
+# ----------------------------------------------------------------
+# https://github.com/berk-karaal/mkdocs-material-mark-as-read
+# -> pip install mkdocs-material-mark-as-read
+#
+  - mark-as-read:
+      read_icon: simple-ticktick
+      updated_icon: fontawesome-solid-circle-exclamation
+      include:
+        - /wiki/.*
+      exclude:
+        - /
+        - /blog/.*
+      texts:
+        mark_as_read: Đánh dấu đã đọc
+        mark_as_unread: Đánh dấu chưa đọc
+        read_tooltip: Đã đọc
+        updated_tooltip: Đã cập nhật
+# ----------------------------------------------------------------
+# https://github.com/pawamoy/markdown-exec
+# -> pip install markdown-exec[ansi]
+#
+# Utilities to execute code blocks in Markdown files.
+# For example, you write a Python code block that computes some HTML, 
+#     and this HTML is injected in place of the code block.
+  - markdown-exec
+# ----------------------------------------------------------------
+# https://github.com/byrnereese/mkdocs-minify-plugin
+# -> pip install mkdocs-minify-plugin
+#
+# An MkDocs plugin to minify HTML, JS or CSS files prior to being written to disk.
+# HTML minification is done using htmlmin2.
+# JS minification is done using jsmin.
+# CSS minification is done using csscompressor.
+  - minify:
+      minify_html: true
+      minify_js: true
+      minify_css: true
+      htmlmin_opts:
+          remove_comments: true
+      cache_safe: true
+      js_files:
+          # - my/javascript/dir/file1.js
+          # - my/javascript/dir/file2.js
+      css_files:
+          # - my/css/dir/file1.css
+          # - my/css/dir/file2.css
+# ----------------------------------------------------------------
+# https://squidfunk.github.io/mkdocs-material/reference/?h=plugins#using-metadata-in-templates
+# -> mkdocs-material
+#
+# In order to add custom meta tags to your document, 
+#     you can extend the theme and override the extrahead block, 
+#     e.g. to add indexing policies for search engines via the robots property:
+  - meta:
+      meta_file: '**/.meta.yml'
+# ----------------------------------------------------------------
+# https://github.com/prcr/mkdocs-meta-descriptions-plugin
+# -> pip install mkdocs-meta-descriptions-plugin
+#
+# Use this MkDocs plugin to automatically generate meta descriptions for your pages 
+#     using the first paragraph of each page. 
+# This is useful if you start each page with a short introduction 
+#     or summary that can be reused as the meta description.
+# 
+# If the page doesn't have a meta description 
+#     defined manually by you  nor automatically by the plugin, 
+#     MkDocs sets the meta description of the page to the value
+#     of your site_description as a fallback.
+  - meta-descriptions:
+      export_csv: false
+      quiet: false
+      enable_checks: false
+      min_length: 50
+      max_length: 160
+# ----------------------------------------------------------------
+# https://github.com/wilhelmer/mkdocs-add-teaser
+# -> pip install mkdocs-add-teaser
+#
+# An MkDocs plugin to customize the first paragraph of your pages, 
+#     and to use it as the page's meta description.
+# This is useful if the first paragraph of your pages
+# contains information that should stand out from the rest of the text, 
+#     e.g., should be printed in bold ("teaser" text)
+# should appear as the page description in search engines (for SEO).
+  # - mkdocs-add-teaser:
+  #     teaser_class: 'teaser'
+  #     add_to_meta: true
+# ----------------------------------------------------------------
+# https://github.com/lukasgeiter/mkdocs-awesome-pages-plugin
+# -> pip install mkdocs-awesome-pages-plugin
+#
+# An MkDocs plugin that simplifies configuring page titles and their order
+# The awesome-pages plugin allows you to
+#     customize how your pages show up in the navigation of your MkDocs 
+#     without having to configure the full structure in your mkdocs.yml. 
+# It gives you detailed control using a small configuration file 
+#     directly placed in the relevant directory of your documentation.
+# This plugin won't do anything if your mkdocs.yml defines a nav or pages entry. 
+# To make use of the features listed below, 
+#     you'll either have to remove the entry completely or add a ... entry to it.
+# For example, to match only the Markdown files starting with introduction-.
+#     ```
+#     nav:
+#         - ... | introduction-*.md
+#         - ...
+#         - summary.md
+#     ```
+  - awesome-pages
+# ----------------------------------------------------------------
+# https://github.com/oprypin/mkdocs-literate-nav
+# -> pip install mkdocs-literate-nav
+#
+# Plugin for MkDocs to specify the navigation in Markdown instead of YAML
+  # - literate-nav:
+  #     nav_file: summary.md
+# ----------------------------------------------------------------
+# https://newtab.kubaandrysek.cz/
+# -> pip install mkdocs-open-in-new-tab
+#
+# This plugin adds JS code to open outgoing links and PDFs in a new tab.
+# The automatic opening of links in a new tab is a common feature of modern websites. 
+# It is also a good practice for accessibility. 
+# However, it is not a default behavior of Markdown. 
+# This plugin adds a JavaScript code to your website 
+#     that opens external links and PDFs in a new tab.
+  - open-in-new-tab
+# ----------------------------------------------------------------
+# https://github.com/mkdocs/mkdocs-redirects
+# -> pip install mkdocs-redirects 
+#
+# Plugin for mkdocs to create page redirects (e.g. for moved/renamed pages)
+  - redirects:
+        redirect_maps: {}
+            # 'old.md': 'new.md'
+            # 'old/file.md': 'new/file.md'
+            # 'some_file.md': 'http://external.url.com/foobar'
+# ----------------------------------------------------------------
+# https://github.com/martinohanlon/mkdocs_autozip
+# -> pip3 install mkdocs-autozip
+#
+# As part of my work on online courses for the Raspberry Pi foundation, 
+#     I wanted to give people access to download a complete zip
+#         of the source content which made up our online courses.
+# 
+# We were already using mkdocs 
+#     to provide a, free to access, mirror of all our course content,
+#     so I decided to create a plugin to automatically zip
+#     all the source files used in creating the site.
+# 
+# Many of the images used in the content are hosted externally, 
+#     so the plugin also needed the ability to download external images 
+#     and include them in the zip.
+  - autozip:
+      source_zip_dir: home/download
+      source_zip_file_name: ACES.zip
+      add_source_zip_to_nav: False
+      source_zip_nav_description: Download ACES's site as zip
+      download_images: true
+      download_image_zip_dir: ACES-images
+      verbose: true
+# ----------------------------------------------------------------
+# https://github.com/zhaoterryy/mkdocs-pdf-export-plugin
+# -> pip install mkdocs-pdf-export-plugin
+#
+# The pdf-export plugin will export all markdown pages in your MkDocs repository 
+#     as PDF files using WeasyPrint. 
+# The exported documents support many advanced features missing in most other PDF exports, 
+#     such as a PDF Index and support for CSS paged media module.
+#
+# Note: Unneeded
+  # - pdf-export:
+  #     verbose: true
+  #     media_type: print
+  #     enabled_if_env: ENABLE_PDF_EXPORT
+  #     theme_handler_path: theme-handler.py
+  
+# ----------------------------------------------------------------
+# https://timvink.github.io/mkdocs-print-site-plugin/print_page.html
+# -> pip3 install mkdocs-print-site-plugin
+# 
+# Note: Overkill and unsuitable, might be considered later for books
+  # - print-site:
+  #     enabled: !ENV [ENABLED_PRINT_SITE, True]
+  #     add_to_navigation: false
+  #     print_page_title: 'All-encompassing Competitive Editorial Slayer'
+  #     add_print_site_banner: false
+  #     # Table of contents
+  #     add_table_of_contents: true
+  #     toc_title: 'Table of Contents'
+  #     toc_depth: 6
+  #     # Content-related
+  #     add_full_urls: false
+  #     enumerate_headings: true
+  #     enumerate_figures: true
+  #     add_cover_page: true
+  #     cover_page_template: ""
+  #     path_to_pdf: ""
+  #     include_css: true
+  #     exclude:
+# ----------------------------------------------------------------
+# https://github.com/orzih/mkdocs-with-pdf
+# -> pip install mkdocs-with-pdf 
+#
+# This plugin will generate a single PDF file from your MkDocs repository. 
+# This plugin is inspired by MkDocs PDF Export Plugin.
+# Cover and Table of Contents integrated in the PDF
+# Automatically numbers on heading(h1-h3).
+# Shift down sub-page headings level.
+# using WeasyPrint.
+# Note: Unusable, github no longer maintained
+  # - with-pdf: 
+  #     author: ACES
+  #     copyright: |-
+  #       Text is available under the <a href="https://creativecommons.org/licenses/by-sa/4.0/" title="https://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution Share Alike 4.0 International</a> License 🧾 <br>
+  #       Copyright &copy; 2020 - 2023 by Vo Hoang Anh <a href="https://www.facebook.com/SPectiar2k/" title="@SPyofgame#2702">[SPyofgame]</a> - <a href="https://discord.gg/mnfrH2Yr7c" title="All-encompassing Competitive Editorial Slayer"> ACES Organization</a> <br>
+  #       🍪 Change cookie settings
+  #     cover: false
+  #     back_cover: true
+  #     cover_title: TITLE TEXT
+  #     cover_subtitle: SUBTITLE TEXT
+  #     custom_template_path: TEMPLATES PATH
+      
+  #     toc_title: TOC TITLE TEXT
+  #     heading_shift: false
+  #     toc_level: 3
+  #     ordered_chapter_level: 2
+  #     excludes_children:
+  #         - 'release-notes/:upgrading'
+  #         - 'release-notes/:changelog'
+      
+  #     exclude_pages:
+  #         - 'bugs/'
+  #         - 'appendix/contribute/'
+  #     convert_iframe:
+  #         - src: IFRAME SRC
+  #           img: POSTER IMAGE URL
+  #           text: ALTERNATE TEXT
+  #         - src: ...
+  #     two_columns_level: 3
+      
+  #     render_js: true
+  #     headless_chrome_path: headless-chromium
+      
+  #     output_path: any-place/document.pdf
+  #     enabled_if_env: ENABLE_PDF_EXPORT
+      
+  #     debug_html: true
+  #     show_anchors: true
+  #     verbose: true
+# ----------------------------------------------------------------
+# https://github.com/quantorconsulting/mkdocs_build_plantuml
+# -> pip3 install mkdocs-build-plantuml-plugin
+# 
+# This plugin automates the generation of PlantUML image files when using mkdocs serve.
+# The motivation behind this plugin is to provide a solution 
+#    for users who prefer not to use inline diagrams 
+#    and have encountered challenges with non-functional !includes.
+  - build_plantuml:
+      render: 'http://127.0.0.1:8000/' # or "local" for local rendering
+      bin_path: '/usr/local/bin/plantuml' # ignored when render: server
+      server: 'http://www.plantuml.com/plantuml' # official plantuml server
+      disable_ssl_certificate_validation: true # for self-signed and invalid certs
+      output_format: 'svg' # or "png"
+      diagram_root: 'docs/diagrams' # should reside under docs_dir
+      output_folder: 'out'
+      input_folder: 'src'
+      input_extensions: '' # comma separated list of extensions to parse, by default every file is parsed
+      theme_enabled: true
+      theme_folder: "include/themes"
+      theme_light: "light.puml"
+      theme_dark: "dark.puml"
+# ----------------------------------------------------------------      
+# https://timvink.github.io/mkdocs-charts-plugin/
+# -> pip3 install mkdocs-charts-plugin
+#
+# MkDocs plugin to create plots from data using the declarative vegalite syntax. 
+# This makes it easier to build reproducible reports.
+# Includes supports for mkdocs-material theme features like instant loading and dark color themes.
+  - charts
+# ----------------------------------------------------------------      
+# https://github.com/zoni/mkdocs-diagrams
+# -> pip install mkdocs-diagrams
+#
+# A plugin for the MkDocs documentation site generator which facilitates easy embedding 
+#     of system architecture diagrams through the Diagrams project (view examples).
+  - diagrams: {} 
+      # file_extension: ".diagrams.py"
+      # max_workers: 5
+      
+# ----------------------------------------------------------------    
+# https://github.com/LukeCarrier/mkdocs-drawio-exporter
+# -> pip install mkdocs-drawio-exporter
+#
+# Exports your Draw.io diagrams at build time for easier embedding into your documentation.
+# Note: Uneeded and Unusuable for now, maybe need dependencies
+  # - drawio-exporter:
+  #     # Diagrams are cached to speed up site generation. The default path is
+  #     # drawio-exporter, relative to the documentation directory.
+  #     cache_dir: 'drawio-exporter'
+  #     # Path to the Draw.io executable:
+  #     #   * drawio on Linux
+  #     #   * draw.io on macOS
+  #     #   * or draw.io.exe on Windows
+  #     # We'll look for it on your system's PATH, then default installation
+  #     # paths. If we can't find it we'll warn you.
+  #     drawio_executable: null
+  #     # Additional Draw.io CLI args
+  #     drawio_args: []
+  #     # Output format (see draw.io --help | grep format)
+  #     format: svg
+  #     # Embed format
+  #     #   * The default is to embed via the <img> tag, only rewriting the
+  #     #     value of the src attribute.
+  #     #   * Consider <object type="image/svg+xml" data="{img_src}"></object>
+  #     #     to enable interactive elements (like hyperlinks) in SVGs.
+  #     embed_format: '{img_open}{img_src}{img_close}'
+  #     # Glob pattern for matching source files
+  #     sources: '*.drawio'
+# ----------------------------------------------------------------    
+# https://github.com/blueswen/mkdocs-glightbox
+# -> pip install mkdocs-glightbox
+#
+# A MkDocs plugin supports image lightbox with GLightbox.
+# GLightbox is a pure javascript lightbox library with mobile support.
+  - glightbox:
+      touchNavigation: true
+      loop: false
+      effect: zoom
+      slide_effect: slide
+      width: 100%
+      height: auto
+      zoomable: true
+      draggable: true
+      skip_classes:
+        - custom-skip-class-name
+        - skip-glightbox
+      auto_caption: true
+      caption_position: bottom
+# ----------------------------------------------------------------    
+# https://github.com/AVATEAM-IT-SYSTEMHAUS/mkdocs-kroki-plugin
+# -> pip install mkdocs-kroki-plugin
+#
+# This is a MkDocs plugin to embed Kroki-Diagrams into your documentation.
+  - kroki:
+      file_types:
+        - png
+        - svg
+      file_type_overrides:
+        mermaid: png
+# ----------------------------------------------------------------    
+# https://github.com/markmap/mkdocs-markmap
+# -> pip install mkdocs-markmap
+#
+# This is a plugin and an extension for mkdocs to add markmap.
+# Note: It loads very long
+  - markmap:
+      base_path: docs
+      encoding: utf-8
+      file_extension: .mm.md
+      d3_version: 6.7.0
+      lib_version: 0.14.1
+      view_version: 0.14.0
+# ----------------------------------------------------------------    
+# https://github.com/fralau/mkdocs-mermaid2-plugin
+# -> pip install mkdocs-mermaid2-plugin[test]
+#
+# An MkDocs plugin that renders Mermaid text descriptions into diagrams 
+#     (flow charts, sequence diagrams, pie charts, etc.).
+  # - mermaid2
+# ----------------------------------------------------------------    
+# https://github.com/soulless-viewer/mkdocs-video
+# -> pip install mkdocs-video
+#
+# This plugin allows you to embed videos on the documentation pages 
+#     using a simple Markdown syntax.
+# Note: Incompatibility, crash on empty pages ?
+  # - mkdocs-video: {}
+  #     is_video: True
+  #     video_muted: True
+  #     video_controls: True
+  #     video_autoplay: False
+  #     video_loop: True
+  #     video_controls: False
+  #     video_type: ogg
+  #     css_style:
+  #       width: "50%"
+  #       height: "22.172vw"
+# ----------------------------------------------------------------    
+# https://squidfunk.github.io/mkdocs-material/plugins/social
+# https://squidfunk.github.io/mkdocs-material/setup/setting-up-social-cards
+# -> mkdocs-material
+#
+# Note: Can not use now 
+# cannot load library 'libcairo.so.2': error 0x7e
+# cannot load library 'libcairo.2.dylib': error 0x7e
+# cannot load library 'libcairo-2.dll': error 0x7e
+# these require updates
+    # - enabled: !ENV [CI, false]
+    # - concurrency: 1
+    # - cache: false
+    # - cache_dir: my/custom/dir
+    # - log: false
+    # - log_level: warn
+    # - cards: false
+    # - cards_dir: my/custom/dir
+    # - cards_layout_dir: layouts
+    # - cards_layout: my-custom-layout
+    # - cards_layout_options:
+    #     - background_image: layouts/background.png
+    #     - background_color: transparent
+    #     - color: "#ffffff" 
+    #     - font_family: Ubuntu
+    #     - font_variant: Condensed
+    #     - logo: layouts/logo.png
+    #     - title: My custom title
+    #     - description: My custom description
+    # - cards_include:
+    #     - blog/*
+    # - cards_exclude:
+    #     - changelog/*
+    # - debug: true
+    # - debug_on_build: true
+    # - debug_grid: false
+    # - debug_grid_step: 64
+    # - debug_color: yellow
+# ----------------------------------------------------------------    
+# https://github.com/bczsalba/termage
+# -> pip install mkdocs-termage-plugin
+#
+# Termage allows you to generate up-to-date, reproducible and real screenshots
+#     of Python output while building your documentation. 
+# It uses PyTermGUI to create the SVGs, and pre-processes your markdown file into a codefences format.
+  - termage
+# Extensions
+markdown_extensions:
+  - markdown.extensions.abbr
+  - markdown.extensions.attr_list
+  - markdown.extensions.def_list
+  - markdown.extensions.tables
+  - markdown.extensions.footnotes
+  - markdown.extensions.md_in_html
+  - markdown.extensions.admonition
+  - markdown.extensions.smarty:
+      smart_quotes: false
+  - toc:
+      permalink: ⚓︎
+      title: Mục lục
+      toc_depth: 4
+      permalink_title: Click để đánh dấu trang ⚓︎
+      slugify: !!python/object/apply:pymdownx.slugs.slugify
+        kwds:
+          case: lower
+  - pymdownx.arithmatex:
+      generic: true
+      block_tag: 'pre'
+  - pymdownx.betterem:
+      smart_enable: all
+  - pymdownx.caret
+  - pymdownx.mark
+  - pymdownx.tilde
+  - pymdownx.details
+  - pymdownx.striphtml:
+      strip_comments: True
+      strip_js_on_attributes: True
+      strip_attributes: []
+  - pymdownx.critic:
+      mode: view
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+      options:
+        custom_icons:
+          - assets/.icons
+  - pymdownx.escapeall:
+      hardbreak: True
+      nbsp: True
+  - pymdownx.highlight:
+      anchor_linenums: true
+      use_pygments: true
+      auto_title: true
+      linenums: true
+      line_spans: __span
+      linenums_style: pymdownx-inline
+      pygments_lang_class: true
+      extend_pygments_lang:
+        - name: php-inline
+          lang: php
+          options:
+            startinline: true
+        - name: pycon3
+          lang: pycon
+          options:
+            python3: true
+  - pymdownx.inlinehilite:
+      custom_inline:
+        - name: math
+          class: arithmatex
+          format: !!python/object/apply:pymdownx.arithmatex.arithmatex_inline_format {kwds: {mode: generic}}
+  - pymdownx.magiclink:
+      repo_url_shortener: true
+      repo_url_shorthand: true
+      social_url_shorthand: true
+      social_url_shortener: true
+      user: SPyofgame
+      repo: es.ac.vn
+      normalize_issue_symbols: true
+  - pymdownx.keys:
+      separator: "\uff0b"
+  - pymdownx.smartsymbols
+  - pymdownx.snippets:
+      base_path:
+      - docs/src/.snippets
+      check_paths: true
+  - pymdownx.superfences:
+      preserve_tabs: true
+      custom_fences:
+        - name: python
+          class: python
+          validator: !!python/name:markdown_exec.validator
+          format: !!python/name:markdown_exec.formatter
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+        - name: vegalite
+          class: vegalite
+          format: !!python/name:mkdocs_charts_plugin.fences.fence_vegalite
+        - name: diagram
+          class: diagram
+          format: !!python/name:pymdownx.superfences.fence_code_format
+        - name: math
+          class: arithmatex
+          format: !!python/object/apply:pymdownx.arithmatex.arithmatex_fenced_format {kwds: {mode: generic, tag: pre}}
+  - pymdownx.tabbed:
+      alternate_style: true
+      slugify: !!python/object/apply:pymdownx.slugs.slugify
+        kwds:
+          case: lower
+  - pymdownx.saneheaders
+  - pymdownx.tasklist:
+      custom_checkbox: true
+      clickable_checkbox: true
+  - pymdownx.progressbar
+  - pymdownx.blocks.html
+  - callouts
+  - neoteroi.timeline
+  - neoteroi.cards
+  - neoteroi.spantable
+  - neoteroi.projects
+extra_javascript:
+  - https://unpkg.com/tablesort@5.3.0/dist/tablesort.min.js
+  - https://unpkg.com/d3@6.7.0/dist/d3.min.js
+  - assets/javascripts/jquery.min.js
+  - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
+  - https://cdn.jsdelivr.net/npm/vega@5
+  - https://cdn.jsdelivr.net/npm/vega-lite@5
+  - https://cdn.jsdelivr.net/npm/vega-embed@6
+  - assets/javascripts/tippy.min.js
+  - assets/javascripts/scrollbar.js
+  - assets/javascripts/progress-bar.js
+  - assets/javascripts/aces.js
+  - assets/javascripts/aces-toc.js
+  - assets/javascripts/aces-iconify.js
+  - assets/javascripts/aces-mermaid.js
+  - assets/javascripts/aces-parallax.js
+  - assets/javascripts/aces-focusify.js
+  - assets/javascripts/aces-cursorify.js
+  - assets/javascripts/aces-sliderify.js
+  - assets/javascripts/aces-comparify.js
+  - assets/javascripts/aces-markmapify.js
+  - assets/javascripts/aces-containify.js
+  - assets/javascripts/aces-table-sorter.js
+  - assets/javascripts/aces-footer-bubble.js
+  - assets/javascripts/aces-palettify.js
+  - assets/javascripts/aces-draggable-code-block.js
+extra_css:
+  - assets/styles/neoteroi.css
+  - assets/styles/heart-beat.css
+  - assets/styles/progress-bar.css
+  - assets/styles/direction-aware.css
+  - assets/styles/tippy.css
+  - assets/styles/aces.css
+  - assets/styles/aces-toc.css
+  - assets/styles/aces-fonts.css
+  - assets/styles/aces-iconify.css
+  - assets/styles/aces-parallax.css
+  - assets/styles/aces-focusify.css
+  - assets/styles/aces-sliderify.css
+  - assets/styles/aces-scrollbar.css
+  - assets/styles/aces-permalink.css
+  - assets/styles/aces-cursorify.css
+  - assets/styles/aces-comparify.css
+  - assets/styles/aces-containify.css
+  - assets/styles/aces-markmapify.css
+  - assets/styles/aces-footer-bubble.css
+  - assets/styles/aces-palettify.css
+  - assets/styles/aces-lab.css
+  - assets/admonitions/tyrpese.css
+  - assets/admonitions/checkpoint.css
+  - assets/admonitions/complexity-time.css
+  - assets/admonitions/complexity-space.css
+  - assets/admonitions/code.css
+  - assets/admonitions/database.css
+  - assets/admonitions/filecpp.css
+  - assets/admonitions/filepy.css
+  - assets/admonitions/idea.css
+  - assets/admonitions/identify.css
+  - assets/admonitions/init.css
+  - assets/admonitions/iterative.css
+  - assets/admonitions/overkill.css
+  - assets/admonitions/overlord.css
+  - assets/admonitions/overmind.css
+  - assets/admonitions/override.css
+  - assets/admonitions/plugin.css
+  - assets/admonitions/recursive.css
+  - assets/admonitions/redirect.css
+  - assets/admonitions/redirects.css
+  - assets/admonitions/result.css
+  - assets/admonitions/search.css
+  - assets/admonitions/spinarch.css
+  - assets/admonitions/spinarrow.css
+  - assets/admonitions/spinbubble.css
+  - assets/admonitions/spinspiral.css
+  - assets/admonitions/stdbug.css
+  - assets/admonitions/stderr.css
+  - assets/admonitions/stdinp.css
+  - assets/admonitions/stdlog.css
+  - assets/admonitions/stdout.css
+  - assets/admonitions/stdval.css
+  - assets/admonitions/upload.css
+  - assets/admonitions/user.css
+  - assets/admonitions/users.css
+# API & Hooks
+hooks:
+  - docs/assets/.hooks/short_link.py
+  - docs/assets/.hooks/GDPR_compliant_fonts.py
+  - docs/assets/.hooks/pymdown_githubish.py
+validation:
+  omitted_files: ignore
+  absolute_links: warn
+  unrecognized_links: warn
+# The default options are
+#  nav:
+#    omitted_files: info
+#    not_found: warn
+#    absolute_links: info
+#  links:
+#    not_found: warn
+#    absolute_links: info
+#    unrecognized_links: info
+# Table of content
+nav:
+  - Home:
+    - About us: 'about/index.md'
+    - Tags: tags.md
+#   - '<code>ACES Source.zip</code>': '../home/download/ACES.zip'
+
+  - Blog:
+    - blogs/index.md
+    # - Posts:
+      # - 'test': 'blogs/posts/hello-world.md'
+
+  - Tyrpese:
+    - 'Tyrpese': tyrpese/index.md
+
+  - Wiki:
+    - 'About': wiki/index.md
+    - Special:
+      - 'About': wiki/special/index.md
+      - 'Common Mistake': wiki/special/common_mistakes/common_mistakes.md
+    - Dynamic Programming:
+      - 'About': wiki/dp/index.md
+      - 'DP Bitmask': wiki/dp/dp_bitmask/dp_bitmask.md
+      - 'DP SOS': wiki/dp/dp_sos/dp_sos.md
+    - Feature Lab:
+      - 'Feature Lab': wiki/lab/index.md
+      - 'Source Memory': wiki/lab/source-memory.md
+      - 'Problem Pattern Cards': wiki/lab/problem-pattern-cards.md
+      - 'Proof Ladder': wiki/lab/proof-ladder.md
+      - 'Command Cockpit': wiki/lab/command-cockpit.md
+    - Testing Prototype:
+      - 'About': wiki/testing/index.md
+      - 'Empty': wiki/testing/empty.md
+      - 'SPy Test': wiki/testing/spy.md
+      - 'SPyofgame Test': wiki/testing/spyofgame.md
+      - 'Ref Test': wiki/testing/refs.md
+      - 'References': wiki/testing/references.md
+      - 'Backup Test': wiki/testing/backup.md
+      - 'Direction Awareness': wiki/testing/direction-awareness.md
+      - 'Comparify': wiki/testing/comparify.md
+      - 'Sliderify': wiki/testing/sliderify.md
+      - 'Mermaid': wiki/testing/mermaid.md
+      - 'Neoteroi': wiki/testing/neoteroi.md
+      - 'Big Long Test': wiki/testing/big-long-text.md
+      - 'Admonition': assets/admonitions/aces-admon.md
+    - Test Navigation:
+      - 'Nav 1': 'https://google.com/'
+      - 'Nav 2': 'https://google.com/'
+      - 'Nav 3': 'https://google.com/'
+      - 'Nav 4': 'https://google.com/'
+      - Test Nav:
+        - 'Nav 1x': 'https://google.com/'
+        - 'Nav 2x': 'https://google.com/'
+        - 'Nav 3x': 'https://google.com/'
+        - 'Nav 4': 'https://google.com/'

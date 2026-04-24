@@ -1,0 +1,295 @@
+/* ================= */
+/* GLOBAL & OVERRIDE */
+/* ================= */
+
+@viewport {
+    zoom: 1.0;
+    min-zoom: 0.5;
+    max-zoom: 2.0;
+}
+
+* {
+    box-sizing: border-box;
+    -o-box-sizing: border-box;
+    -ms-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    -webkit-box-sizing: border-box;
+}
+
+:focus {
+    outline: none;
+}
+
+:target {
+    scroll-margin-top: 50px;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+@media screen and (min-width: 76.25em) {
+    .md-top {
+        z-index: 27;
+        top: 5px !important;
+    }
+}
+
+:root {
+    --md-tooltip-width: 27em;
+}
+
+.md-tooltip {
+    max-height: 27em;
+}
+
+.md-grid {
+    max-width: initial;
+}
+
+.md-header {
+    z-index: 27;
+}
+
+/* 
+.md-nav__link.md-nav__link--passed.md-nav__link--active::after {
+} */
+/* =============== */
+/* HEADER & BANNER */
+/* =============== */
+/* Logo */
+.md-logo img {
+max-width: 100%;
+height: auto;
+border-radius: 50%;
+}
+
+/* Search Bar */
+.md-search {
+    margin-left: 1em;
+    margin-right: 1em;
+}
+
+.md-search__input {
+    padding-right: 0px;
+}
+
+[dir=ltr] .md-header__source {
+    margin-left: 0;
+    max-width: 10%;
+}
+
+/* Navigation Buttons */
+.md-tabs__link--active {
+    font-weight: Bold;
+}
+
+.md-tabs__link {
+    font-size: 1.7em;
+}
+
+
+
+
+
+
+/* ================= */
+/* TABLE OF CONTENTS */
+/* ================= */
+
+/* Sidebar  */
+[dir=ltr] .md-sidebar__inner {
+    padding: 0px;
+    margin: 0px;
+}
+
+[dir=ltr] .md-tabs__list {
+    margin-left: 1.6em;
+}
+
+.md-sidebar__scrollwrap {
+    margin: 0px;
+}
+
+/* Left Sidebar */
+.md-sidebar .md-sidebar--primary {
+    inline-size: 10vw;
+}
+
+/* Right Sidebar */
+.md-nav--secondary .md-nav__title ::after {
+    content: '>';
+}
+
+.md-sidebar--secondary .md-nav__list .md-nav__item {
+    padding-right: 0;
+}
+
+.md-sidebar .md-sidebar--secondary {
+    inline-size: 10vw;
+}
+
+div.md-sidebar.md-sidebar--secondary a span span::after {
+    margin-left: 0em;
+    width: 0px;
+}
+
+/* Title */
+.md-header__title--active .md-header__ellipsis .md-header__topic .md-ellipsis::before {
+    content: 'Topic: ';
+}
+
+/* Navigation Link */
+.md-nav__link--active .md-ellipsis {
+    color: hsl(288, 79%, 50%) !important;
+}
+
+.md-nav__link--active .md-ellipsis ::after {
+    margin-left: 1em;
+    content: "";
+    display: block;
+    width: 16px;
+    height: 16px;
+    float: right;
+}
+
+/* Heading Anchor */
+h1:has(.fake-toc),
+h2:has(.fake-toc),
+h3:has(.fake-toc),
+h4:has(.fake-toc),
+h5:has(.fake-toc),
+h6:has(.fake-toc) {
+    float: left;
+}
+
+.fake-toc {
+    margin: 0;
+    padding: 0;
+}
+
+.fake-toc+.headerlink {
+    float: left;
+    margin-left: -1.5em !important;
+}
+
+.md-nav__link.md-nav__link--passed.md-nav__link--active::after {
+    content: '';
+    width: 1em;
+    height: 1em;
+    background-repeat: no-repeat;
+}
+
+
+
+/* ========== */
+/* STRUCTURAL */
+/* ========== */
+
+.grid-info {
+    grid-template-columns: repeat(auto-fit, minmax(10.27rem, 1fr)) !important;
+    margin: 0em 2.7em !important;
+    grid-gap: 1.27em !important;
+}
+
+/* ==================== */
+/* EFFECTS & ANIMATIONS */
+/* ==================== */
+
+
+
+/* ================= */
+/* FOOTER & SPONSORS */
+/* ================= */
+
+/*
+    .md-footer {
+        z-index: 1;
+        display: grid;
+        position: relative;
+        grid-area: footer;
+        min-height: 12em;
+    }
+    
+    .md-footer .bubbles {
+        z-index: -1;
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        height: 1em;
+        background: var(--md-footer-bg-color);
+        filter: url("#blob");
+    }
+    
+    .md-footer .bubbles .bubble {
+        z-index: -1;
+        position: absolute;
+        left: var(--position, 50%);
+        background: var(--md-footer-bg-color);
+        border-radius: 100%;
+        animation: bubble-size var(--time, 4s) ease-in infinite var(--delay, 0s), bubble-move var(--time, 4s) ease-in infinite var(--delay, 0s);
+        transform: translate(-50%, 100%);
+    }
+    
+    @keyframes bubble-size {
+        0%, 27% {
+            width: var(--size, 0.75em);
+            height: var(--size, 0.5em);
+        }
+        72%, 88% {
+            width: var(--size, 1.25em);
+            height: var(--size, 1em);
+        }
+        100% {
+            width: 0em;
+            height: 0em;
+        }
+    }
+    
+    @keyframes bubble-move {
+        0% {
+            bottom: -2em;
+        }
+        100% {
+            bottom: var(--distance, 10em);
+        }
+    }
+    */
+
+
+
+
+
+
+
+/* =================== */
+/* COPYRIGHT & LICENSE */
+/* =================== */
+
+
+
+
+/* =============== */
+/* FEATURE STYLING */
+/* =============== */
+
+/* https://facelessuser.github.io/pymdown-extensions/extensions/details/ */
+/* details.no-details:not([open])>* {
+    display: none;
+}
+
+details.no-details:not([open]) summary {
+    display: block;
+} */
+
+.mkdocs-markmap {
+    max-width: 72vw;
+    max-height: 72vh;
+}
+
+/* .teaser {
+    font-weight: bold;
+    font-size: 120%;
+    color: darkgray;
+} */

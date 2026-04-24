@@ -1,0 +1,125 @@
+## Note: in order to use other extension yml files, this file must be used first
+## Focus: This file should only includes the least possible of plugins that
+##            other extensions must depend on
+##            important extensions that should be started first
+## End of note 
+## </>
+# Extensions
+markdown_extensions:
+## mkdocs
+  - markdown.extensions.abbr
+  - markdown.extensions.attr_list
+  - markdown.extensions.def_list
+  - markdown.extensions.tables
+  - markdown.extensions.footnotes
+  - markdown.extensions.md_in_html
+  - markdown.extensions.admonition
+  - markdown.extensions.smarty:
+      smart_quotes: false
+## mkdocs-material
+  - toc:
+      permalink: ⚓︎
+      title: Mục lục
+      toc_depth: 4
+      permalink_title: Click để đánh dấu trang ⚓︎
+      slugify: !!python/object/apply:pymdownx.slugs.slugify
+        kwds:
+          case: lower
+## mkdocs-pymdownx
+  - pymdownx.arithmatex:
+      generic: true
+      block_tag: 'pre'
+  - pymdownx.betterem:
+      smart_enable: all
+  - pymdownx.caret
+  - pymdownx.mark
+  - pymdownx.tilde
+  - pymdownx.details
+  - pymdownx.striphtml:
+      strip_comments: True
+      strip_js_on_attributes: True
+      strip_attributes: []
+  - pymdownx.critic:
+      mode: view
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+      options:
+        custom_icons:
+          - assets/.icons
+  - pymdownx.escapeall:
+      hardbreak: True
+      nbsp: True
+  - pymdownx.highlight:
+      anchor_linenums: true
+      use_pygments: true
+      auto_title: true
+      linenums: true
+      line_spans: __span
+      linenums_style: pymdownx-inline
+      pygments_lang_class: true
+      extend_pygments_lang:
+        - name: php-inline
+          lang: php
+          options:
+            startinline: true
+        - name: pycon3
+          lang: pycon
+          options:
+            python3: true
+  - pymdownx.inlinehilite:
+      custom_inline:
+        - name: math
+          class: arithmatex
+          format: !!python/object/apply:pymdownx.arithmatex.arithmatex_inline_format {kwds: {mode: generic}}
+  - pymdownx.magiclink:
+      repo_url_shortener: true
+      repo_url_shorthand: true
+      social_url_shorthand: true
+      social_url_shortener: true
+      user: SPyofgame
+      repo: es.ac.vn
+      normalize_issue_symbols: true
+  - pymdownx.keys:
+      separator: "\uff0b"
+  - pymdownx.smartsymbols
+  - pymdownx.snippets:
+      base_path:
+      - docs/src/.snippets
+      check_paths: true
+  - pymdownx.superfences:
+      preserve_tabs: true
+      custom_fences:
+        - name: python
+          class: python
+          validator: !!python/name:markdown_exec.validator
+          format: !!python/name:markdown_exec.formatter
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+        - name: vegalite
+          class: vegalite
+          format: !!python/name:mkdocs_charts_plugin.fences.fence_vegalite
+        - name: diagram
+          class: diagram
+          format: !!python/name:pymdownx.superfences.fence_code_format
+        - name: math
+          class: arithmatex
+          format: !!python/object/apply:pymdownx.arithmatex.arithmatex_fenced_format {kwds: {mode: generic, tag: pre}}
+  - pymdownx.tabbed:
+      alternate_style: true
+      slugify: !!python/object/apply:pymdownx.slugs.slugify
+        kwds:
+          case: lower
+  - pymdownx.saneheaders
+  - pymdownx.tasklist:
+      custom_checkbox: true
+      clickable_checkbox: true
+  - pymdownx.progressbar
+  - pymdownx.blocks.html
+## other dependencies
+  - callouts
+  - neoteroi.timeline
+  - neoteroi.cards
+  - neoteroi.spantable
+  - neoteroi.projects

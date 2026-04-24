@@ -1,0 +1,44 @@
+## Note: in order to use other setting yml files, this file must be used first
+## Focus: This file should only includes the least possible of plugins that
+##            other setting must depend on
+##            important setting that should be started first
+## End of note 
+## </>
+# General Setting
+theme:
+  name: material
+  custom_dir: .overrides
+  static_templates: 
+    - 404.html
+  font:
+    text: Roboto
+    code: Roboto Mono
+  homepage: https://discord.gg/mnfrH2Yr7c
+  features:
+    # - navigation.instant # Something are incompatible with this
+    - navigation.tabs
+    # - navigation.tabs.sticky
+    - navigation.sections
+    - navigation.expand
+    - navigation.path
+    - navigation.prune 
+    - navigation.indexes
+    - navigation.tracking
+    - navigation.tooltips
+    - navigation.footer
+    - navigation.top
+    - toc.follow
+    # - toc.integrate
+    - search.highlight
+    - search.suggest
+    - search.share
+    - header.tooltips
+    # - header.autohide
+    - announce.dismiss
+    - content.tabs.link
+    - content.tooltips
+    - content.code.copy
+    - content.code.select
+    - content.code.annotate
+    # - content.action.edit # STRICTLY BECAREFUL: THIS ALLOW USERS TO EDIT YOUR PAGE OR FOLK IT
+    # - content.action.view # STRICTLY BECAREFUL: THIS ALLOW USERS TO VIEW YOUR PAGE's SOURCE

@@ -1,0 +1,112 @@
+## Note: in order to use other plugins, this file must be used first
+## Focus: This file should only includes the least possible of plugins that
+##            other plugins must depend on
+##            important plugins that should be started first
+## End of note 
+## </>
+plugins:
+# ----------------------------------------------------------------
+# https://squidfunk.github.io/mkdocs-material/setup/setting-up-site-search
+# -> pip install mkdocs-material
+#
+# Material for MkDocs provides an excellent client-side search implementation,
+#   omitting the need for the integration of third-party services, 
+#   which might not be compliant with privacy regulations. 
+# Moreover, search even works offline, allowing users to download your documentation.
+  - search:
+      separator: '[\s\-,:!=\[\]()"/]+|(?!\b)(?=[A-Z][a-z])|\.(?!\d)|&[lg]t;'
+# ----------------------------------------------------------------
+# https://timvink.github.io/mkdocs-table-reader-plugin/
+# -> pip install mkdocs-table-reader-plugin
+#
+# MkDocs plugin that enables a markdown tag like `{{ read_csv('table.csv') }}`
+#    to directly insert various table formats into a page.
+# Disabled by default because it requires pandas (native dependency on MSYS Python).
+# Enable only after pandas and this plugin are available in the current interpreter.
+#  - table-reader
+# ----------------------------------------------------------------
+# https://mkdocstrings.github.io/
+# -> pip install mkdocstrings
+
+# mkdocstrings is a Python library that helps you automatically generate documentation
+#   for your project using MkDocs, a static site generator for writing documentation. 
+# It can work with various programming languages as long as there's a handler for it. 
+# Some of its features include 
+#   theme support,
+#   automatic cross-referencing, 
+#   inline documentation injection, 
+#   global and local yml configuration,
+#   reasonable defaults for easy setup.
+  - mkdocstrings:
+      enabled: !ENV [ENABLE_MKDOCSTRINGS, true]
+  #    custom_templates: templates
+      default_handler: python
+      handlers:
+        python:
+          paths: [., src, py]
+          options:
+            show_source: false
+# ----------------------------------------------------------------
+# https://github.com/oprypin/mkdocs-gen-files
+# -> pip install mkdocs-gen-files
+#
+# Plugin for MkDocs to programmatically generate documentation pages during the build
+  - gen-files:
+      scripts:
+        - docs/assets/generators/aces.py  # or any other name or path
+# ----------------------------------------------------------------
+# https://github.com/orzih/mkdocs-extra-sass-plugin
+# -> pip install mkdocs-extra-sass-plugin
+#
+# This plugin adds stylesheets to your mkdocs site from Sass/SCSS.
+# Disabled by default because libsass cannot be built in some environments (e.g. MSYS Python).
+# Enable only when mkdocs-extra-sass-plugin and libsass are available.
+#  - extra-sass
+# ----------------------------------------------------------------
+# https://squidfunk.github.io/mkdocs-material/setup/building-for-offline-usage/?h=offline#built-in-offline-plugin
+# -> mkdocs-material
+#
+# The built-in offline plugin makes sure that the site search
+#     works when you distribute the contents of your site directory as a download.
+  - offline:
+      enabled: !ENV [OFFLINE, false]
+# ----------------------------------------------------------------
+# https://squidfunk.github.io/mkdocs-material/plugins/optimize/#configuration
+# -> mkdocs-material
+#
+# Note: It aint worth optimizing right now, tradeoff time <-> quality
+  - optimize:
+      concurrency: 1
+      enabled: !ENV [CI, false]
+      cache: false
+      cache_dir: my/custom/dir
+      optimize: false
+      optimize_png: false
+      optimize_png_speed: 1
+      optimize_png_strip: false
+      optimize_jpg: false
+      optimize_jpg_quality: 75
+      optimize_jpg_progressive: false
+      # optimize_include:
+      #   - screenshots/*
+      # optimize_exclude:
+      #   - vendor/*
+      print_gain: false
+      print_gain_summary: false
+# ----------------------------------------------------------------
+# https://squidfunk.github.io/mkdocs-material/setup/ensuring-data-privacy/#built-in-privacy-plugin
+# -> mkdocs-material
+#
+# The built-in privacy plugin automatically identifies external assets as part of the build process
+#     and downloads all assets for very simple self-hosting. 
+  - privacy:
+      assets_fetch: true
+      assets_fetch_dir: assets/external
+      assets_include:
+        - unsplash.com/*
+      assets_exclude:
+        - cdn.jsdelivr.net/npm/mathjax@3/* 
+        - giscus.app/*
+      links_attr_map:
+        target: _blank
+      links_noopener: true

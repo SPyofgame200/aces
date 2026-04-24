@@ -1,0 +1,20 @@
+## Note: in order to use other config yml files, this file must be used first
+## Focus: This file should only includes the least possible of plugins that
+##            other configs must depend on
+##            important configs that should be started first
+## End of note 
+## </>
+extra:
+  annotate:
+    json: [.s2]
+  generator: false
+  social:
+    - icon: fontawesome/brands/discord
+      link: https://discord.gg/mnfrH2Yr7c
+      name: Editorial Slayer - Official Discord
+    - icon: fontawesome/brands/facebook
+      link: https://www.facebook.com/SPectiar2k
+      name: SPyofgame - Official Facebook
+    - icon: fontawesome/brands/dev
+      link: https://www.facebook.com/nghia.tran.1903
+      name: emladevops - Official Facebook

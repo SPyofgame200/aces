@@ -1,0 +1,12 @@
+## Note: it requires config_requirement to work, and have 2 spaces indent
+## Focus: This file only includes the configs that 
+##             related to language selection
+##             translation of the website
+## End of note
+## </>
+  alternate:
+    - name: English
+      link: /en/ 
+      lang: en
+    - name: Vietnamese
+      link: /

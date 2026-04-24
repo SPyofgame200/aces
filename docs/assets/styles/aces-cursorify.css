@@ -1,0 +1,23 @@
+.cursorify-trail {
+    position: absolute;
+    background-color: rgb(227,227,227, 0.227);
+    border-radius: 50%;
+    z-index: 10;
+}
+
+.md_parallax5 {
+    background: transparent;
+    height: 0em;
+}
+
+.cursorify-focus {
+    pointer-events: none;
+    position: absolute;
+    stroke: white;
+    z-index: 10;
+}
+
+.cursorify-focus line {
+    stroke-dasharray: 27;
+    transform-origin: center;
+}

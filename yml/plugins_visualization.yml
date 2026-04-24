@@ -1,0 +1,191 @@
+## Note: it requires required_plugins to work, and have 2 spaces indent
+## Focus: This file only includes the plugins that 
+##            visualize the content better
+##            allow customized drawing
+##            handle image in specific ways
+## End of note 
+## </>
+# ----------------------------------------------------------------
+# https://github.com/quantorconsulting/mkdocs_build_plantuml
+# -> pip3 install mkdocs-build-plantuml-plugin
+# 
+# This plugin automates the generation of PlantUML image files when using mkdocs serve.
+# The motivation behind this plugin is to provide a solution 
+#    for users who prefer not to use inline diagrams 
+#    and have encountered challenges with non-functional !includes.
+  - build_plantuml:
+      render: 'http://127.0.0.1:8000/' # or "local" for local rendering
+      bin_path: '/usr/local/bin/plantuml' # ignored when render: server
+      server: 'http://www.plantuml.com/plantuml' # official plantuml server
+      disable_ssl_certificate_validation: true # for self-signed and invalid certs
+      output_format: 'svg' # or "png"
+      diagram_root: 'docs/diagrams' # should reside under docs_dir
+      output_folder: 'out'
+      input_folder: 'src'
+      input_extensions: '' # comma separated list of extensions to parse, by default every file is parsed
+      theme_enabled: true
+      theme_folder: "include/themes"
+      theme_light: "light.puml"
+      theme_dark: "dark.puml"
+# ----------------------------------------------------------------      
+# https://timvink.github.io/mkdocs-charts-plugin/
+# -> pip3 install mkdocs-charts-plugin
+#
+# MkDocs plugin to create plots from data using the declarative vegalite syntax. 
+# This makes it easier to build reproducible reports.
+# Includes supports for mkdocs-material theme features like instant loading and dark color themes.
+  - charts
+# ----------------------------------------------------------------      
+# https://github.com/zoni/mkdocs-diagrams
+# -> pip install mkdocs-diagrams
+#
+# A plugin for the MkDocs documentation site generator which facilitates easy embedding 
+#     of system architecture diagrams through the Diagrams project (view examples).
+  - diagrams: {} 
+      # file_extension: ".diagrams.py"
+      # max_workers: 5
+      
+# ----------------------------------------------------------------    
+# https://github.com/LukeCarrier/mkdocs-drawio-exporter
+# -> pip install mkdocs-drawio-exporter
+#
+# Exports your Draw.io diagrams at build time for easier embedding into your documentation.
+# Note: Uneeded and Unusuable for now, maybe need dependencies
+  # - drawio-exporter:
+  #     # Diagrams are cached to speed up site generation. The default path is
+  #     # drawio-exporter, relative to the documentation directory.
+  #     cache_dir: 'drawio-exporter'
+  #     # Path to the Draw.io executable:
+  #     #   * drawio on Linux
+  #     #   * draw.io on macOS
+  #     #   * or draw.io.exe on Windows
+  #     # We'll look for it on your system's PATH, then default installation
+  #     # paths. If we can't find it we'll warn you.
+  #     drawio_executable: null
+  #     # Additional Draw.io CLI args
+  #     drawio_args: []
+  #     # Output format (see draw.io --help | grep format)
+  #     format: svg
+  #     # Embed format
+  #     #   * The default is to embed via the <img> tag, only rewriting the
+  #     #     value of the src attribute.
+  #     #   * Consider <object type="image/svg+xml" data="{img_src}"></object>
+  #     #     to enable interactive elements (like hyperlinks) in SVGs.
+  #     embed_format: '{img_open}{img_src}{img_close}'
+  #     # Glob pattern for matching source files
+  #     sources: '*.drawio'
+# ----------------------------------------------------------------    
+# https://github.com/blueswen/mkdocs-glightbox
+# -> pip install mkdocs-glightbox
+#
+# A MkDocs plugin supports image lightbox with GLightbox.
+# GLightbox is a pure javascript lightbox library with mobile support.
+  - glightbox:
+      touchNavigation: true
+      loop: false
+      effect: zoom
+      slide_effect: slide
+      width: 100%
+      height: auto
+      zoomable: true
+      draggable: true
+      skip_classes:
+        - custom-skip-class-name
+        - skip-glightbox
+      auto_caption: true
+      caption_position: bottom
+# ----------------------------------------------------------------    
+# https://github.com/AVATEAM-IT-SYSTEMHAUS/mkdocs-kroki-plugin
+# -> pip install mkdocs-kroki-plugin
+#
+# This is a MkDocs plugin to embed Kroki-Diagrams into your documentation.
+  - kroki:
+      file_types:
+        - png
+        - svg
+      file_type_overrides:
+        mermaid: png
+# ----------------------------------------------------------------    
+# https://github.com/markmap/mkdocs-markmap
+# -> pip install mkdocs-markmap
+#
+# This is a plugin and an extension for mkdocs to add markmap.
+# Note: It loads very long
+  - markmap:
+      base_path: docs
+      encoding: utf-8
+      file_extension: .mm.md
+      d3_version: 6.7.0
+      lib_version: 0.14.1
+      view_version: 0.14.0
+# ----------------------------------------------------------------    
+# https://github.com/fralau/mkdocs-mermaid2-plugin
+# -> pip install mkdocs-mermaid2-plugin[test]
+#
+# An MkDocs plugin that renders Mermaid text descriptions into diagrams 
+#     (flow charts, sequence diagrams, pie charts, etc.).
+  # - mermaid2
+# ----------------------------------------------------------------    
+# https://github.com/soulless-viewer/mkdocs-video
+# -> pip install mkdocs-video
+#
+# This plugin allows you to embed videos on the documentation pages 
+#     using a simple Markdown syntax.
+# Note: Incompatibility, crash on empty pages ?
+  # - mkdocs-video: {}
+  #     is_video: True
+  #     video_muted: True
+  #     video_controls: True
+  #     video_autoplay: False
+  #     video_loop: True
+  #     video_controls: False
+  #     video_type: ogg
+  #     css_style:
+  #       width: "50%"
+  #       height: "22.172vw"
+# ----------------------------------------------------------------    
+# https://squidfunk.github.io/mkdocs-material/plugins/social
+# https://squidfunk.github.io/mkdocs-material/setup/setting-up-social-cards
+# -> mkdocs-material
+#
+# Note: Can not use now 
+# cannot load library 'libcairo.so.2': error 0x7e
+# cannot load library 'libcairo.2.dylib': error 0x7e
+# cannot load library 'libcairo-2.dll': error 0x7e
+# these require updates
+    # - enabled: !ENV [CI, false]
+    # - concurrency: 1
+    # - cache: false
+    # - cache_dir: my/custom/dir
+    # - log: false
+    # - log_level: warn
+    # - cards: false
+    # - cards_dir: my/custom/dir
+    # - cards_layout_dir: layouts
+    # - cards_layout: my-custom-layout
+    # - cards_layout_options:
+    #     - background_image: layouts/background.png
+    #     - background_color: transparent
+    #     - color: "#ffffff" 
+    #     - font_family: Ubuntu
+    #     - font_variant: Condensed
+    #     - logo: layouts/logo.png
+    #     - title: My custom title
+    #     - description: My custom description
+    # - cards_include:
+    #     - blog/*
+    # - cards_exclude:
+    #     - changelog/*
+    # - debug: true
+    # - debug_on_build: true
+    # - debug_grid: false
+    # - debug_grid_step: 64
+    # - debug_color: yellow
+# ----------------------------------------------------------------    
+# https://github.com/bczsalba/termage
+# -> pip install mkdocs-termage-plugin
+#
+# Termage allows you to generate up-to-date, reproducible and real screenshots
+#     of Python output while building your documentation. 
+# It uses PyTermGUI to create the SVGs, and pre-processes your markdown file into a codefences format.
+  - termage

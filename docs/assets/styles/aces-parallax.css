@@ -1,0 +1,25 @@
+/**
+ * 
+**/
+.md-main {
+    min-height: 55em;
+}
+
+/**
+ *  footer should always being at the bottom, so zoom out doesn't break the page
+**/ 
+.md-footer {
+    bottom: 0;
+    width: 100%;
+}
+
+/**
+ *  make parallax as backgrounds for effects
+**/ 
+.md-parallax1,
+.md-parallax2,
+.md-parallax3,
+.md-parallax4,
+.md-parallax5 {
+    z-index: -10;
+}

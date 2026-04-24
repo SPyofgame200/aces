@@ -1,0 +1,42 @@
+## Note: it requires setting_requirement to work, and have 2 spaces indent
+## Focus: This file only includes the settings
+##            that allow use to toogle theme
+##            to change the whole color palette
+## End of note
+## </>
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: light
+      primary: grey
+      accent: deep orange
+      toggle:
+        icon: octicons/sun-16
+    #   name: '<center>Simple<br>Twilight<br>Theme</center>'
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: black
+      accent: deep purple
+      toggle:
+        icon: material/weather-night
+    #   name: '<center>Cat<br>Night<br>Theme</center>'
+    - media: "(prefers-color-scheme: aces)"
+      scheme: aces
+      primary: blue
+      accent: deep orange
+      toggle:
+        icon: material/gradient-horizontal
+        name: '<center>Gradient<br>Glass<br>Theme</center>'
+    - media: "(prefers-color-scheme: acesnight)"
+      scheme: acesnight
+      primary: green
+      accent: deep purple
+      toggle:
+        icon: material/eye-off-outline
+    #   name: '<center>Outer<br>Space<br>Theme</center>'
+    # - media: "(prefers-color-scheme: cyberpunk)"
+    #   scheme: cyberpunk
+    #   primary: black
+    #   accent: deep purple
+    #   toggle:
+    #     icon: material/application-parentheses-outline
+    #     name: '<center>Cyberpunk<br>Theme</center>'
